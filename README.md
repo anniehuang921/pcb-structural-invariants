@@ -4,6 +4,7 @@ Mini-Thesis 探討同版型 PCB 的正常模板與待測影像經對位後，哪
 
 | 進度 | 內容與入口 |
 |---|---|
+| 已完成 | [有限體交集 POC](experiments/finite-field/README.md) · [中文圖解](experiments/finite-field/Finite_Field_POC.pdf) · [英文草稿](experiments/finite-field/manuscript.md)。理想單像素唯一解碼，DeepPCB 主尺度 0/164，另附對位與失敗稽核。 |
 | 已完成 | [DeepPCB 第一輪](experiments/deeppcb-first/README.md)：正常模板位移、局部矩陣與驗證門檻。[實驗報告](experiments/deeppcb-first/DeepPCB_H_Report_v2.pdf) |
 | 已完成 | [第二輪實驗報告](experiments/deeppcb-recheck/DeepPCB_Experiment_Report.md)：對位、差分、梯度投影與正常子空間。[重現指令](experiments/deeppcb-recheck/README.md) |
 | 已完成，探索分析 | [視窗尺度及命中重疊](experiments/deeppcb-recheck/DeepPCB_Scale_and_H_Review.md)；[逐框數據](experiments/deeppcb-recheck/scale_results/label_matches.csv) 與 [重現指令](experiments/deeppcb-recheck/Reproduce_Scale.md) |
