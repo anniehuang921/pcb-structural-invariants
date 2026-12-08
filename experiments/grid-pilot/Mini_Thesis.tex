@@ -1,0 +1,83 @@
+\documentclass{article}
+\usepackage{arxiv}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[hidelinks]{hyperref}
+\raggedbottom
+\title{Learning Sparse Local Structural Constraints for Tiny Defect Detection}
+\author{Ming-Yi Huang\\Department of Computer Science and Information Engineering\\National Central University}
+\date{December 5, 2026}
+\renewcommand{\shorttitle}{Sparse Local Constraints for Tiny Defect Detection}
+\renewcommand{\headeright}{CE5089 Mini-Thesis}
+\renewcommand{\undertitle}{Exploratory Study}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We test whether sparse, location-dependent linear checks fitted to normal image patches improve tiny-defect localization over dense minor principal components. On the MVTec AD Grid category, all ten tested configurations missed the six regions of at most 256 pixels at their independently calibrated 5\% image-alarm targets. The sparse and dense methods raised alarms on five and three of 21 normal test images, respectively. Sparse inference was faster than dense inference, while fixed differences and a median template were faster still. The experiment provides preliminary evidence about CPU cost and false alarms, with little evidence about relative recall.
+\end{abstract}
+\keywords{Industrial anomaly detection \and sparse linear operators \and minor PCA \and normal-only learning}
+
+\section{Introduction}
+Fine defects can have a small pixel footprint. We ask whether a small set of checks that remain stable on normal data can localize such defects. The principal comparison controls input, patch size, locality, number of checks, valid image border, and normal-only calibration between the sparse model and dense minor PCA. A fixed contrast operator and a normal median template test whether learning adds value over inexpensive alternatives. Secondary questions concern CPU cost, the effect of the coverage constraints, and sensitivity to small shifts. We treat Grid as exploratory because an earlier, separate pilot accessed its test split.
+
+\section{Related Work}
+PCA residual monitoring uses variation orthogonal to a dominant normal subspace \cite{jackson}. Sparse PCA commonly restricts the support of loadings for dominant components \cite{zou}; here variance is minimized over a finite set of sparse contrast rules. Cosparse analysis and Analysis K-SVD provide prior work on analysis operators and their induced subspaces \cite{nam,rubinstein}. PaDiM models normal feature distributions by spatial patch location \cite{padim}. Industrial PCB inspection has long used registered comparisons and structural design-rule checks \cite{moganti}. The contribution tested here is an empirical question about localization, blind spots, and CPU cost under comparable conditions.
+
+\section{Method}
+\subsection{Local residual and decision rule}
+For each valid image position $p$, let $x_p\in[0,1]^9$ be its row-major $3\times3$ grayscale patch and $g(p)$ its tile in a fixed $4\times4$ grid of patch centers. The fit data yield the group mean $\mu_g$ and sample covariance $\Sigma_g$. We sample up to 128 positions per fit image per tile uniformly without replacement. Selection uses $\widetilde\Sigma_g=0.75\Sigma_g+0.25\Sigma_{\mathrm{pooled}}$.
+
+For each of $m=3$ rows $h_{gr}$, define
+\begin{align}
+ s_{gr} &= \max\{\sqrt{h_{gr}^{\mathsf T}\Sigma_g h_{gr}},\;2/255\},\\
+ S_p &= \max_{r\le m}
+ \left|h_{gr}^{\mathsf T}(x_p-\mu_g)\right|/s_{gr},\qquad
+ M(I)=\max_p S_p .
+\end{align}
+Rows are unit-norm zero-sum contrasts, so a constant intensity shift leaves their response unchanged in the absence of clipping and rounding. Each method's alarm threshold is the $\lceil (n+1)(1-0.05)\rceil$-th smallest calibration image maximum. An alarm requires a strict exceedance. The rank argument concerns marginal calibration under exchangeability \cite{bates}. We separately report observed test false alarms.
+
+\subsection{Sparse selection and blind directions}
+The bank contains 36 two-pixel contrasts with weights $\pm1/\sqrt{2}$ and 378 four-pixel contrasts with two weights $+1/2$ and two $-1/2$. At each step we select the feasible row that minimizes $h^{\mathsf T}\widetilde\Sigma_g h$. A feasible row has a center coefficient of magnitude at least 0.5, adds a previously unused off-center offset, and is linearly independent of the selected rows. Fixed bank order breaks ties. The procedure uses an exact finite search at each greedy step.
+
+For a perturbation $\delta$, the change in signed residual is $H_g\delta$, where $H_g$ stacks the selected rows. The perturbation is invisible to that patch precisely when $\delta\in\ker H_g$. A rank-three operator has a six-dimensional null space. A zero column leaves a single-pixel change at that offset invisible within that patch. Other overlapping patches can still respond. Coverage and sensitivity constraints can reduce some local blind spots. Their effect on real-defect localization remains an empirical question.
+
+\section{Experiments}
+\subsection{Data, metrics and comparators}
+We used MVTec AD Grid \cite{mvtec}, with native $1024\times1024$ grayscale images. Seed 20261205 assigns the 264 official training normals to 158 fit, 53 normal validation and 53 calibration images. The official test split contains 21 normals and 57 defect images with masks. Decoded image hashes are checked for duplicates. Tile sampling and inference use full patches, excluding one pixel at each image border for every method. With 53 calibration images each method freezes its 52nd ordered image maximum before test evaluation.
+
+A tiny region is an eight-connected component of the original mask with area at most 256 pixels. A region is localized if at least 10\% of its pixels within the common valid region exceed the threshold. We report observed normal test false alarms, approximate pixel AP with 8,192 log-spaced score cutpoints, and CPU scoring time excluding I/O and evaluation. Dense minor PCA uses three lowest-variance directions in the zero-sum subspace per tile. Fixed contrasts compare the center against three fixed neighbors. The median comparator uses the pixelwise median of fit-normal images. Ten configurations include global variants, two-point sparsity, and removal of either or both constraints.
+
+\subsection{Results}
+\begin{table}[htbp]
+\caption{Exploratory Grid results at a shared 5\% calibration target. False alarms are measured on held-out normal test images. CPU time is median scoring latency.}
+\label{tab:main}
+\centering
+\input{Grid_Results_Table.tex}
+\end{table}
+The six tiny regions occur in four images, all with area 65--256 pixels. All ten methods localized zero of six. Sparse test false alarms were $23.8\%$ (exact 95\% CI $8.2$--$47.2\%$), versus $14.3\%$ for dense minor PCA ($3.0$--$36.3\%$). Sparse scoring took approximately half the dense model's time on the measured CPU. The fixed operator and median template had shorter latency and fewer observed false alarms. With zero tiny detections, a paired bootstrap of the recall difference returned a degenerate zero interval. The small number of images provides little information about population recall.
+
+\subsection{Ablation and diagnostics}
+All 16 sparse operators had rank three and each used eight of nine offsets. All 48 selected rows used four nonzero coefficients. Removing the center constraint, the coverage constraint, or both produced exactly the same matrices at every tile. Their agreement therefore does not identify the effect of these constraints. The global sparse variant raised five alarms on 21 test normals and the two-point variant raised two, with zero tiny detections in both cases. In validation the sparse method raised three alarms out of 53 on the common interior, and three after each of the four one-pixel shifts and a brightness increase of $5/255$. These aggregate counts do not establish stability across other shifts or across individual images.
+
+\section{Limitations}
+Grid is an exploratory category with only four tiny-bearing test images under the current definition. The sparse and dense methods exceeded their nominal normal alarm targets in this test. Confirmation should keep the same criteria and report the absolute count of tiny regions on an independently held-out category. Cable is the proposed confirmation category. DeepPCB permits a separate paired-template comparison because it contains aligned templates, box annotations, and manually added defects \cite{deeppcb}. The held-out Cable and DeepPCB experiments are pending. A PCB claim requires board-aware splitting and a matched-information comparison with absolute difference and XOR.
+
+\section{Conclusion}
+This exploratory experiment did not support better tiny-defect localization from sparse local checks. The sparse model reduced CPU scoring time relative to dense minor PCA, with more observed normal alarms, while simpler comparators scored faster. The study provides a reproducible CPU comparison and identifies which controls affected the learned checks.
+
+\paragraph{AI usage statement.}
+ChatGPT assisted with literature retrieval, formalization, experimental code and tests, analysis, and LaTeX drafting. The research direction and task constraints came from the author. During verification the generated implementation's matrix operations were replaced with equivalent contractions after runtime warnings, and the tests and Grid experiment were rerun. The companion reflection documents these changes and the remaining limits of the evidence.
+
+\begin{thebibliography}{10}
+\bibitem{jackson} J.~E. Jackson and G.~S. Mudholkar. Control procedures for residuals associated with principal component analysis. \textit{Technometrics}, 21(3), 1979. \url{https://doi.org/10.1080/00401706.1979.10489779}
+\bibitem{zou} H. Zou, T. Hastie, and R. Tibshirani. Sparse principal component analysis. \textit{Journal of Computational and Graphical Statistics}, 15(2), 2006. \url{https://doi.org/10.1198/106186006X113430}
+\bibitem{nam} S. Nam, M.~E. Davies, M. Elad, and R. Gribonval. The cosparse analysis model and algorithms. \textit{Applied and Computational Harmonic Analysis}, 34(1), 2013. \url{https://doi.org/10.1016/j.acha.2012.03.006}
+\bibitem{rubinstein} R. Rubinstein, T. Peleg, and M. Elad. Analysis K-SVD: A dictionary-learning algorithm for the analysis sparse model. \textit{IEEE Transactions on Signal Processing}, 61(3), 2013.
+\bibitem{padim} T. Defard, A. Setkov, A. Loesch, and R. Audigier. PaDiM. \url{https://arxiv.org/abs/2011.08785}
+\bibitem{moganti} M. Moganti, F. Ercal, C.-H. Dagli, and S. Tsunekawa. Automatic PCB inspection algorithms: a survey. \textit{Computer Vision and Image Understanding}, 63(2), 1996.
+\bibitem{bates} S. Bates, E. Candes, L. Lei, Y. Romano, and M. Sesia. Testing for outliers with conformal p-values. \textit{Annals of Statistics}, 51(1), 2023.
+\bibitem{mvtec} P. Bergmann, M. Fauser, D. Sattlegger, and C. Steger. MVTec AD: A comprehensive real-world dataset for unsupervised anomaly detection. \textit{CVPR}, 2019.
+\bibitem{deeppcb} S. Tang, F. He, X. Huang, and J. Yang. Online PCB defect detector on a new PCB defect dataset. 2019. \url{https://arxiv.org/abs/1902.06197}
+\end{thebibliography}
+\end{document}

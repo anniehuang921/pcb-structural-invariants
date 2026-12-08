@@ -1,0 +1,108 @@
+\documentclass[11pt,a4paper,fontset=fandol]{ctexart}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\title{Learning Sparse Local Structural Constraints for Tiny Defect Detection\\[5pt]\large 基於稀疏局部結構約束學習之微小瑕疵檢測}
+\author{黃明怡}
+\date{博士班課程 Mini-Thesis｜研究計畫稿｜2026 年 12 月 5 日}
+\begin{document}
+\maketitle
+\begin{abstract}
+本文研究只使用正常影像學習位置群組化的稀疏線性檢查規則，並以獨立正常影像控制警報。核心問題為：在原解析度灰階影像、相同推論資訊與誤報校準條件下，低正常變異且具局部擾動敏感性的稀疏規則，能否提高微小瑕疵的定位召回率？以 DeepPCB 診斷 PCB 結構與模板差分，以 MVTec AD 探索正常資料學習與真實瑕疵定位。本文為研究與評估規格，效果與適用範圍待實驗判定。
+\end{abstract}
+
+\section{研究問題與判準}
+\begin{enumerate}
+\item \textbf{RQ1（主要）}：在相同 5\% 正常影像警報校準目標下，位置群組化的 sparse operator 能否比同位置的 dense minor PCA 與固定差分規則提高 tiny-region recall？主要對照預先指定為同位置的 dense minor PCA，固定規則等保留為實用對照。
+\item \textbf{RQ2}：位置分組、稀疏度與覆蓋限制個別有多少增益？正常相位、亮度、對位或邊緣何時反過來主導分數？
+\item \textbf{RQ3}：有同片 golden template 時，學習的 operator 過濾差分是否優於直接 $|I-T|$／XOR？若只有速度、檢查點可讀性或跨擾動穩定度受益，該收益能否量化？
+\end{enumerate}
+首選為小型候選規則庫配合空間分組。Dense minor PCA 最容易建立理論與實驗對照，適合正常資料量有限或稀疏規則不穩定時。模板差分有很低的成本，若產線提供可靠的逐片對位模板，且其定位和誤報表現較佳，就採用差分作為工程方案。衡量定位、誤報、時間、峰值記憶體及規則可讀性。
+
+\section{數學定義與可反駁的假設}
+
+\textbf{記號。} $x_p\in[0,1]^9$ 是灰階影像座標 $p$ 的原解析度 $3\times3$ patch，$g(p)$ 為有效中心座標的相對位置群組（固定 $4\times4$ 格），$H_p=H_{g(p)}\in\mathbb R^{3\times9}$。以訓練正常影像估計群組 patch 平均 $\mu_g$ 及樣本 covariance $\Sigma_g$。採用 $\widetilde\Sigma_g=0.75\Sigma_g+0.25\Sigma_{\rm pooled}$ 選規則。每張正常影像每群組均勻無放回取最多 128 個 patch，避免大影像主導。$p$ 表示位置，群組內共享參數，能否改用更細位置須靠獨立影像數和穩定性判定。
+
+\textbf{線性規則與容忍區。} 第 $r$ 條規則 $h_{gr}$ 滿足 $\|h_{gr}\|_2=1$、$h_{gr}^{\top}\mathbf1=0$。令 $r_{gr}(x)=h_{gr}^{\top}(x-\mu_g)$，$s_{gr}=\max\{\sqrt{h_{gr}^{\top}\Sigma_gh_{gr}},\,2/255\}$，$D_g=\operatorname{diag}(s_{gr})$。位置分數為 $S_p=\|D_g^{-1}H_g(x_p-\mu_g)\|_\infty$。標準差只提供分數尺度，尾端不假設 Gaussian。$S_p\le t$ 的交集是厚度由 $ts_{gr}$ 決定的 affine slabs。以影像分數 $M(I)=\max_p S_p$ 在獨立正常 calibration 影像取第 $k=\lceil(n+1)(1-\alpha)\rceil$ 小的值，$\alpha=0.05$，告警用嚴格大於。若 $k>n$，回報有限樣本下無可用有限門檻。交換性、事先固定計分規則與獨立正常校準是邊際警報控制的前提 \cite{bates}。固定門檻、不同群組或不同批次的實測 FPR 仍須個別呈現。
+
+\textbf{已知數學結果。} Dense minor PCA 取最小特徵值方向，使 Rayleigh quotient 最小；受 $\mathbf1^\perp$ 限制時，先把 covariance 投影到該子空間。普通 PCA 保留最大變異成分，其正交補的 residual energy 正是已知 PCA 監控方法 \cite{jackson}。有限樣本下的零特徵值可能只是估計秩不足。以 SVD 從所學 $H_g$ 求 $\ker H_g$ 並記錄 rank tolerance $\max(m,d)\epsilon_{64}\sigma_{\max}$。擾動 $\delta$ 會增加帶符號殘差 $H_g\delta$，且完全不可見當且僅當 $\delta\in\ker H_g$。精確零殘差集合為 $\mu_g+\ker H_g$。$\ker H_g$ 是不可辨識集合，包含常數亮度偏移，也可能包含不合法結構。若 $\operatorname{rank}(H_g)=3$，局部零空間維數為 6。單像素 $\delta=a e_j$ 的標準化殘差差值大小為 $|a|\|D_g^{-1}H_ge_j\|_\infty$。這個量衡量局部增量，實際警報還依賴原始殘差，兩者也可能抵銷。對全圖而言，重疊 patch 的共同不可見集合是 $\bigcap_p\ker(H_{g(p)}P_p)$，其中 $P_p$ 抽取 patch。
+
+\textbf{最強反例。} 若 patch 位於二值 PCB 的純黑或純白區，大量規則的訓練變異同時為零，且單張 golden image 差分就能精準反映新增／缺失像素。另一個反例是正常影像的 1 px 相位偏移比真瑕疵變化更大。研究因此保留尺度下限、固定差分與模板均值對照、共同邊界和 shift 診斷，並在真實瑕疵上獨立驗證。rank 為 3 時也無法保證任意 4-sparse 局部擾動可辨識，因為任取 4 欄必線性相依。雙像素同號／異號及單像素 gain 應預先分析，僅用作可解釋診斷。
+
+\section{可執行的有限規則選擇}
+先列舉正負號以中心優先、否則依索引固定的 unit-norm contrast。二點規則為 $(e_i-e_j)/\sqrt2$。四點規則為 $(e_i+e_j-e_k-e_l)/2$，四個 offset 互異，對同一支持集列舉三種唯一正負分組。每規則最多 $k_s=4$ 個非零係數，主方法選 $m=3$ 條；$k_s=2$ 是資源消融。每一步從候選規則中找最低 $h^\top\widetilde\Sigma_g h$ 的可行者。完整版本要求 $|h_4|\ge0.5$（0-based 中心）、至少一個新的非中心 offset、與已選規則線性獨立。平手依固定庫順序。第 $r$ 步為有限集精確選擇，整個規則集合是 greedy 解。二點中心差分保證在本規格下可選完三條。保存 rank、各欄標準化 gain、非中心覆蓋、選中方向與跨重抽樣的支持集 Jaccard。
+
+競爭版本為 $\mathbf1^\perp$ 的同群組 dense minor PCA，以及固定中心對右／下／左的三條二點規則。消融拆為：全域 sparsity、取消中心 gain、取消新增 offset、二點規則。取消限制時保留同一候選庫、尺度、邊界、列數與 rank。比較 full vs 同樣中心限制但取消覆蓋，可辨識 coverage 增益；比較 full vs 同樣覆蓋但取消中心可檢查 sensitivity。兩條件皆取消的版本可作低變異優先的對照。DINO、Saab 及連續式 sparse eigenproblem 留待 CPU 灰階驗證之後。
+
+\section{資料、切分與資訊對等}
+\begin{tabularx}{\linewidth}{p{2.1cm}XX}
+\toprule
+資料 & 用途與標註 & 資訊與限制 \\ \midrule
+DeepPCB & 1,500 pairs，640×640，六類 bbox；來源有人工補入的瑕疵。優先 audit 公開切分及原始板／掃描來源，再跑 paired comparison。 & 同片清理過的 template 可在 paired track 使用。tile、同原掃描、重複模板、相同版型依 manifest 隔離。真實來源若無逐實例標記，全部結果描述為來源混合。只有 bbox，不把其矩形視為瑕疵 mask。\\
+MVTec AD & Grid 為探索類別，既有 ResNet pilot 已使用其 test。Cable 預指定為同規格確認類別，使用官方正常 train 與 test masks。 & 原解析度轉灰階，官方 test normals 和缺陷全程 hold out。Cable 若 tiny 區域不足，結果列為不確定，保留所有尺寸分層。確認類別前先凍結設計。\\
+\bottomrule
+\end{tabularx}
+
+\textbf{DeepPCB 兩個 track。} P0 單張輸入只可用訓練板模板學習正常結構；當測試版型不同，這是 leave-board/layout-out transfer。P1 同版型同片模板可在測試推論輸入，訓練仍只使用訓練群組的正常模板。P1 比較 ABS、XOR、固定規則對 $x(I)-x(T)$ 的響應及 learned $D_g^{-1}H_g[x(I)-x(T)]$；最後一項也等於同一模型兩張帶符號殘差之差。共同以同一分割與候選後處理評估。公開模板為清理過的影像，加上輸入已二值化；缺少重複正常掃描時，不可用 $I=T$ 自配對估計正常誤報。P1 此時只報 ranking AP/FROC 及背景框警報代理，清楚標示無法估計真實正常 FPR。P0 若只有少數獨立板、來源不可回溯或無法建立獨立正常校準，也維持探索定位結果。Manifest 優先記錄板／掃描、版型、裁切與 template hash、近重複、重疊與配對，先查官方 split 名單，再依可驗證的 group 分割；資料不支持分組時公開寫出證據缺口。本文使用作者釋出的 benchmark 說明 \cite{deeppcb,deeprepo}。
+
+\textbf{MVTec AD 主試驗。} 只在官方 train/good 內以固定種子 20261205 對整張影像做約 60/20/20 的 fit、normal validation、normal calibration 切分；確保至少 19 個獨立 calibration 樣本。影像重複以 decoded hash 查核，若能取得物件／批次來源則整組切分。Fit 估計規則及尺度，validation 看尾部、相位、邊界與數值穩定性，calibration 只製造閾值，test 一次性評估。共同 ROI 只去掉每邊 1 px 以形成完整 patch，記錄因此排除的 GT 像素及 component。基準含固定差分、全域／位置群組 dense minor PCA、位置 median $|I-\operatorname{median}_{\rm fit}(I)|$（正常群組尺度可用 fit 時取得的可靠估計）；湊同樣的灰階、幾何、聚合、校準樣本與 CPU 執行條件。尺寸不一致的資料先依已知幾何建立共同解析度子集，避免將 tiny 瑕疵或 masks 重採樣。資料使用依官方授權 \cite{mvtec}。
+
+\section{指標、失敗條件與可重現性}
+\begin{itemize}
+\item \textbf{主要指標}：MVTec AD 在官方原始 mask 的 8-connected component 面積 $1\text{--}256\,\mathrm{px}^2$ 定義 tiny。可評估 component 中至少 10\% 像素超過固定閾值才算命中，以命中數／component 數報告。分層 $1\text{--}16$、$17\text{--}64$、$65\text{--}256$、$>256$，另表列含 tiny 影像數。分層使用原 mask 面積；命中使用共同 ROI 內像素。另報固定 log bins 的近似 pixel AP（含正常圖、共同 ROI）、positive pixel prevalence、實測正常影像 FPR 與 exact binomial 95\% CI、整體區域 recall、CPU 逐張 scoring latency p50／p95、模型及運行記憶體。FROC 為次要佐證，正常壓力測試由 photo offset 與 $\pm1$ px shift 評估，遮掉外插 invalid 邊界並與同 ROI 的正常圖比較，不重新校準。
+\item \textbf{DeepPCB 定位}：定義 small box 面積不大於 $256\,\mathrm{px}^2$，另報相同尺寸分層。固定 24 個幾何比例閾值乘各法的理論分數上限，8-connected 預測元件轉 bbox，以元件最大分數排序，1 對 1 greedy 配對至最大 IoU 尚未使用的 GT。回報 class-agnostic AP@0.33、AP@0.50 與 small-box Recall／FROC。先同時匹配所有尺寸，已合理命中非小框的預測不算 small-box FP。框外候選／張是 proxy；若 test normals 存在則另報真實 FP。此類別無關設定與原文的分類 AP 不直接相比。
+\item \textbf{不確定性}：同一批測試影像的 paired cluster bootstrap 2,000 次（有板來源時以板為單位）報 recall 差值區間。報每類計數、原始分數與失敗圖。若全零導致 bootstrap 退化，標為低資訊並保留原始數量。至少 30 個 tiny regions 且分布於至少 20 張確認影像為初步證據門檻。工程上的 go 判準暫定優於 dense 至少 5 percentage points 且差值 95\% CI 下界大於 0，實測 FPR 不比 dense 高超過 5 pp 且自身不高於 10\%；和固定差分／median 對照有分歧時逐項揭露。這些數字屬預先建議的課程決策門檻，不等同產線規格。
+\item \textbf{停損}：若 confirmation 無足量 tiny 標註、正常圖的警報極不穩定或缺少獨立資料，寫為不確定。若稀疏規則 recall 無增益而 computation cost 下降，報告效率與精度的 trade-off。若 matched template difference 同時有較佳定位與成本，將 operator 的研究價值縮到無配對模板的情境。若正常漂移淹沒訊號，補做已登錄的相位與邊緣診斷，任何修正另設版本及保留新確認資料。
+\item \textbf{重現}：記錄資料來源／授權、資料版次、解碼 SHA-256、split manifest、參數與種子、Python 套件鎖版、CPU/threads、threshold rank、模型與分數圖、逐圖／逐區域 CSV 和完整 stdout。校驗正常與異常路徑、邊界、null space、校準 ties、無有限門檻、空標註及配對規則。既有 Grid/Screw pilot 報告過邊界主導與 5\% 校準目標下 tiny localization 為零，列為探索背景，不能當成這個 operator 的結果。
+\end{itemize}
+
+
+\section{已執行的探索結果}
+Grid 使用本地公開 MVTec AD 資料，fit／normal validation／calibration 為 158／53／53 張，test 21 正常、57 瑕疵。校準取第 52 小影像分數。原始標註共有 170 個區域，其中 6 個符合 $\le256$ pixels，分布於 4 張影像，皆落於 65--256 的分層。所有 10 個方法的 tiny 定位均為 0/6。
+\begin{center}
+\begin{tabular}{lrrrr}
+\toprule
+方法 & Tiny 命中 & 正常誤報 & Pixel AP（\%） & p50（ms） \\
+\midrule
+Sparse（主方法） & 0/6 & 5/21 & 0.92 & 17.53 \\
+Dense minor PCA & 0/6 & 3/21 & 0.86 & 33.32 \\
+固定差分 & 0/6 & 2/21 & 0.93 & 10.07 \\
+正常 median & 0/6 & 0/21 & 1.02 & 0.24 \\
+Sparse（兩點） & 0/6 & 2/21 & 0.93 & 10.08 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Sparse 的 Grid 實測正常 FPR 為 23.8\%（exact 95\% CI 為 8.2--47.2\%）；dense 為 14.3\%（3.0--36.3\%）。此設定未通過預定 go 判準。Sparse 的計分快於 dense，固定差分與 median 在這個 CPU 的計分又更快。移除中心限制、coverage 限制或兩者同時移除，16 個群組選出的規則與主方法完全一致，因此這次消融沒有產生可辨識的條件差異。Grid 的正常 validation 中 sparse 最高分落在有效 ROI 邊緣 8 px 內的僅 1/53；既有 ResNet pilot 的邊界現象未在這項診斷反覆出現。Tiny recall 差值的 bootstrap 因所有方法均為零而退化，且只有四張含 tiny 的圖。本輪只能判斷 Grid 未提供支持，還需按計畫驗證 Cable 的證據量與 DeepPCB 的資訊對等性。
+
+\section{兩週執行時程與投稿主張}
+以 12 月 7 日至 20 日（台灣時間）為可調整的兩週。課程網站列 12 月 21 日口頭發表及繳交 mini-thesis PDF、原始程式與 AI 協作紀錄，並要求能說明研究結果與程式邏輯。第一講第 8--10 頁也要求 LaTeX／Overleaf、揭露 AI 貢獻及自行驗證。這是前期研究規格。第 13 週 HW3 講義更新為 12 月 20 日 23:59:59 繳交，並指定 arXiv preprint 單欄範本、正文 3--10 頁及 5 分鐘影片。請以修訂英文正文為準。\cite{course}
+\begin{tabularx}{\linewidth}{p{2.1cm}XX}
+\toprule
+日期 & 任務 & 交付／轉向條件 \\ \midrule
+12/7--8 & 盤點 DeepPCB groups、binary/tiny/normal availability。鎖定 manifest、ROI、確認類別與主指標。 & 正常校準條件未成立，DeepPCB 保留為 paired benchmark。\\
+12/9--11 & 執行 Grid 探索與 MVTec 正常壓力測試、PCB 差分對照。完成 rank、gain、覆蓋診斷。 & 輸出規則圖、shape/threshold/unit checks、逐圖分數；凍結確認設定。\\
+12/12--13 & 跑位置、稀疏度、中心 gain、coverage 消融。從正常影像判讀邊界和高分案例。 & 完成主表空殼及確認前 checkpoint。\\
+12/14--16 & Cable 確認、群組 bootstrap，DeepPCB 單張／配對比較。 & 同時列成效、誤報、時間及缺失，保留負結果。\\
+12/17--20 & 重跑核對、完成 LaTeX results/discussion 與 AI 協作紀錄。 & 原資料授權留存、程式一鍵執行、表格由原始輸出重建。\\
+\bottomrule
+\end{tabularx}
+
+\textbf{學術定位。} PCA residual／minor directions、稀疏 loading、analysis operator、PCB 差分、結構檢查與位置適應性皆有前例 \cite{jackson,zou,nam,rubinstein,moganti,padim,pcbpatch}。Sparse PCA 通常求主要變異方向；將目標改成小變異方向有清楚數學意義，單靠換優化方向不足以立新。Cosparse analysis 研究 $\Omega x$ 的零元素與子空間模型，operator 的非零係數少是另一個可明確定義的性質；兩者可能共存。PaDiM 在對應 patch 位置建 normal feature distribution，PCB 的局部自監督 patch 方法亦已有研究。候選貢獻是「可檢查的局部擾動／位置盲區，如何改變正常-only 微小瑕疵定位及其 CPU 成本」的可信實證，仍需驗證 coverage 真的帶來增益，且相關方法調查暫不支持最早、首次或 SOTA 主張。
+
+\begin{thebibliography}{10}
+\bibitem{jackson} Jackson and Mudholkar (1979). Control Procedures for Residuals Associated With Principal Component Analysis. \url{https://doi.org/10.1080/00401706.1979.10489779}
+\bibitem{zou} Zou, Hastie and Tibshirani (2006). Sparse Principal Component Analysis. \url{https://doi.org/10.1198/106186006X113430}
+\bibitem{nam} Nam, Davies, Elad and Gribonval (2013). The Cosparse Analysis Model and Algorithms. \url{https://doi.org/10.1016/j.acha.2012.03.006}
+\bibitem{rubinstein} Rubinstein, Peleg and Elad (2013). Analysis K-SVD. \url{https://elad.cs.technion.ac.il/wp-content/uploads/2018/02/Analysis-KSVD-IEEE-TSP.pdf}
+\bibitem{moganti} Moganti, Ercal and Dagli (1993). Visual Inspection Algorithms for Printed Circuit Board Patterns: A Survey. \url{https://scholarsmine.mst.edu/comsci_techreports/48/}
+\bibitem{padim} Defard, Setkov, Loesch and Audigier (2021). PaDiM. \url{https://arxiv.org/abs/2011.08785}
+\bibitem{pcbpatch} PCB Defect Detection With Self-Supervised Learning of Local Image Patches. \url{https://www.sciencedirect.com/science/article/pii/S0263224123011752}
+\bibitem{deeppcb} Tang, He, Huang and Yang (2019). Online PCB Defect Detector On A New PCB Defect Dataset. \url{https://arxiv.org/abs/1902.06197}
+\bibitem{deeprepo} DeepPCB dataset and benchmark protocol. \url{https://github.com/tangsanli5201/DeepPCB}
+\bibitem{mvtec} Bergmann, Fauser, Sattlegger and Steger (2019). MVTec AD. \url{https://www.mvtec.com/research-teaching/datasets/mvtec-ad}
+\bibitem{course} 陳弘軒 (2026). CE5089 科技輔助研究方法與研究程式開發。\url{https://in.ncu.edu.tw/~hhchen/courses/tarp/}
+\bibitem{bates} Bates, Candes, Lei, Romano and Sesia (2023). Testing for Outliers with Conformal p-Values. \url{https://arxiv.org/abs/2104.08279}
+\end{thebibliography}
+\end{document}

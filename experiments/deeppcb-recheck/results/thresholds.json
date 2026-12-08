@@ -1,0 +1,47 @@
+{
+  "raw_rms5": {
+    "0.5": null,
+    "2": null,
+    "5": null
+  },
+  "global_rms5": {
+    "0.5": null,
+    "2": null,
+    "5": null
+  },
+  "local_rms3": {
+    "0.5": null,
+    "2": null,
+    "5": null
+  },
+  "local_rms5": {
+    "0.5": null,
+    "2": null,
+    "5": null
+  },
+  "local_rms7": {
+    "0.5": null,
+    "2": null,
+    "5": null
+  },
+  "local_proj3": {
+    "0.5": null,
+    "2": null,
+    "5": null
+  },
+  "local_proj5": {
+    "0.5": null,
+    "2": null,
+    "5": null
+  },
+  "local_proj7": {
+    "0.5": null,
+    "2": null,
+    "5": null
+  },
+  "local_svd5": {
+    "0.5": 0.534346,
+    "2": 0.525357,
+    "5": 0.514315
+  }
+}

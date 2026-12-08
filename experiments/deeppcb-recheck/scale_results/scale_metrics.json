@@ -1,0 +1,1625 @@
+[
+  {
+    "phase": "validation",
+    "method": "local_rms3",
+    "mode": "calibration2",
+    "cutoff": null,
+    "hits": null,
+    "fp_per_image": null
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms3",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 33,
+    "total": 105,
+    "recall": 0.3142857142857143,
+    "frames": 20,
+    "fp_per_image": 3.35,
+    "boxhits": 28,
+    "bands": [
+      [
+        1,
+        5
+      ],
+      [
+        28,
+        80
+      ],
+      [
+        4,
+        20
+      ]
+    ],
+    "types": [
+      [
+        3,
+        22
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        18
+      ],
+      [
+        5,
+        18
+      ],
+      [
+        7,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj3",
+    "mode": "calibration2",
+    "cutoff": null,
+    "hits": null,
+    "fp_per_image": null
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj3",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 35,
+    "total": 105,
+    "recall": 0.3333333333333333,
+    "frames": 20,
+    "fp_per_image": 3.25,
+    "boxhits": 31,
+    "bands": [
+      [
+        2,
+        5
+      ],
+      [
+        29,
+        80
+      ],
+      [
+        4,
+        20
+      ]
+    ],
+    "types": [
+      [
+        3,
+        22
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        18
+      ],
+      [
+        5,
+        18
+      ],
+      [
+        9,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms5",
+    "mode": "calibration2",
+    "cutoff": null,
+    "hits": null,
+    "fp_per_image": null
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms5",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 40,
+    "total": 105,
+    "recall": 0.38095238095238093,
+    "frames": 20,
+    "fp_per_image": 3.0,
+    "boxhits": 36,
+    "bands": [
+      [
+        2,
+        5
+      ],
+      [
+        32,
+        80
+      ],
+      [
+        6,
+        20
+      ]
+    ],
+    "types": [
+      [
+        4,
+        22
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        6,
+        18
+      ],
+      [
+        6,
+        18
+      ],
+      [
+        9,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj5",
+    "mode": "calibration2",
+    "cutoff": null,
+    "hits": null,
+    "fp_per_image": null
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj5",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 41,
+    "total": 105,
+    "recall": 0.3904761904761905,
+    "frames": 20,
+    "fp_per_image": 2.95,
+    "boxhits": 37,
+    "bands": [
+      [
+        2,
+        5
+      ],
+      [
+        33,
+        80
+      ],
+      [
+        6,
+        20
+      ]
+    ],
+    "types": [
+      [
+        4,
+        22
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        7,
+        18
+      ],
+      [
+        6,
+        18
+      ],
+      [
+        9,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms7",
+    "mode": "calibration2",
+    "cutoff": null,
+    "hits": null,
+    "fp_per_image": null
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms7",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 47,
+    "total": 105,
+    "recall": 0.44761904761904764,
+    "frames": 20,
+    "fp_per_image": 2.65,
+    "boxhits": 42,
+    "bands": [
+      [
+        2,
+        5
+      ],
+      [
+        36,
+        80
+      ],
+      [
+        9,
+        20
+      ]
+    ],
+    "types": [
+      [
+        7,
+        22
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        9,
+        18
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        7,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj7",
+    "mode": "calibration2",
+    "cutoff": null,
+    "hits": null,
+    "fp_per_image": null
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj7",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 48,
+    "total": 105,
+    "recall": 0.45714285714285713,
+    "frames": 20,
+    "fp_per_image": 2.6,
+    "boxhits": 43,
+    "bands": [
+      [
+        2,
+        5
+      ],
+      [
+        37,
+        80
+      ],
+      [
+        9,
+        20
+      ]
+    ],
+    "types": [
+      [
+        7,
+        22
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        9,
+        18
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        7,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms9",
+    "mode": "calibration2",
+    "cutoff": null,
+    "hits": null,
+    "fp_per_image": null
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms9",
+    "mode": "top5",
+    "time_ms": 1.8411670000000324,
+    "hits": 49,
+    "total": 105,
+    "recall": 0.4666666666666667,
+    "frames": 20,
+    "fp_per_image": 2.55,
+    "boxhits": 44,
+    "bands": [
+      [
+        1,
+        5
+      ],
+      [
+        37,
+        80
+      ],
+      [
+        11,
+        20
+      ]
+    ],
+    "types": [
+      [
+        10,
+        22
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        13,
+        18
+      ],
+      [
+        7,
+        18
+      ],
+      [
+        5,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj9",
+    "mode": "calibration2",
+    "cutoff": null,
+    "hits": null,
+    "fp_per_image": null
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj9",
+    "mode": "top5",
+    "time_ms": 10.955708000000008,
+    "hits": 49,
+    "total": 105,
+    "recall": 0.4666666666666667,
+    "frames": 20,
+    "fp_per_image": 2.55,
+    "boxhits": 43,
+    "bands": [
+      [
+        1,
+        5
+      ],
+      [
+        36,
+        80
+      ],
+      [
+        12,
+        20
+      ]
+    ],
+    "types": [
+      [
+        11,
+        22
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        8,
+        18
+      ],
+      [
+        6,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms11",
+    "mode": "calibration2",
+    "cutoff": null,
+    "hits": null,
+    "fp_per_image": null
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms11",
+    "mode": "top5",
+    "time_ms": 1.7732919999999819,
+    "hits": 53,
+    "total": 105,
+    "recall": 0.5047619047619047,
+    "frames": 20,
+    "fp_per_image": 2.35,
+    "boxhits": 43,
+    "bands": [
+      [
+        2,
+        5
+      ],
+      [
+        37,
+        80
+      ],
+      [
+        14,
+        20
+      ]
+    ],
+    "types": [
+      [
+        13,
+        22
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        6,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj11",
+    "mode": "calibration2",
+    "cutoff": 1.0,
+    "hits": 28,
+    "fp_per_image": 2.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj11",
+    "mode": "top5",
+    "time_ms": 10.925896499999922,
+    "hits": 54,
+    "total": 105,
+    "recall": 0.5142857142857142,
+    "frames": 20,
+    "fp_per_image": 2.3,
+    "boxhits": 45,
+    "bands": [
+      [
+        2,
+        5
+      ],
+      [
+        38,
+        80
+      ],
+      [
+        14,
+        20
+      ]
+    ],
+    "types": [
+      [
+        13,
+        22
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        9,
+        18
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        7,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms13",
+    "mode": "calibration2",
+    "cutoff": 0.929465,
+    "hits": 42,
+    "fp_per_image": 1.9
+  },
+  {
+    "phase": "validation",
+    "method": "local_rms13",
+    "mode": "top5",
+    "time_ms": 1.7736874999999541,
+    "hits": 56,
+    "total": 105,
+    "recall": 0.5333333333333333,
+    "frames": 20,
+    "fp_per_image": 2.2,
+    "boxhits": 46,
+    "bands": [
+      [
+        2,
+        5
+      ],
+      [
+        39,
+        80
+      ],
+      [
+        15,
+        20
+      ]
+    ],
+    "types": [
+      [
+        14,
+        22
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        7,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj13",
+    "mode": "calibration2",
+    "cutoff": 0.922301,
+    "hits": 40,
+    "fp_per_image": 1.95
+  },
+  {
+    "phase": "validation",
+    "method": "local_proj13",
+    "mode": "top5",
+    "time_ms": 10.898312000000022,
+    "hits": 56,
+    "total": 105,
+    "recall": 0.5333333333333333,
+    "frames": 20,
+    "fp_per_image": 2.2,
+    "boxhits": 47,
+    "bands": [
+      [
+        2,
+        5
+      ],
+      [
+        39,
+        80
+      ],
+      [
+        15,
+        20
+      ]
+    ],
+    "types": [
+      [
+        14,
+        22
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        8,
+        18
+      ],
+      [
+        12,
+        18
+      ],
+      [
+        7,
+        20
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_rms3",
+    "mode": "descriptive2",
+    "cutoff": null,
+    "hits": 0,
+    "fp_per_image": 0.0
+  },
+  {
+    "phase": "test",
+    "method": "local_rms3",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 164,
+    "total": 464,
+    "recall": 0.35344827586206895,
+    "frames": 74,
+    "fp_per_image": 2.7837837837837838,
+    "boxhits": 163,
+    "bands": [
+      [
+        46,
+        113
+      ],
+      [
+        117,
+        341
+      ],
+      [
+        1,
+        10
+      ]
+    ],
+    "types": [
+      [
+        30,
+        106
+      ],
+      [
+        27,
+        83
+      ],
+      [
+        32,
+        72
+      ],
+      [
+        27,
+        77
+      ],
+      [
+        20,
+        62
+      ],
+      [
+        28,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_proj3",
+    "mode": "descriptive2",
+    "cutoff": null,
+    "hits": 0,
+    "fp_per_image": 0.0
+  },
+  {
+    "phase": "test",
+    "method": "local_proj3",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 217,
+    "total": 464,
+    "recall": 0.4676724137931034,
+    "frames": 74,
+    "fp_per_image": 2.0675675675675675,
+    "boxhits": 216,
+    "bands": [
+      [
+        62,
+        113
+      ],
+      [
+        154,
+        341
+      ],
+      [
+        1,
+        10
+      ]
+    ],
+    "types": [
+      [
+        43,
+        106
+      ],
+      [
+        35,
+        83
+      ],
+      [
+        41,
+        72
+      ],
+      [
+        35,
+        77
+      ],
+      [
+        26,
+        62
+      ],
+      [
+        37,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_rms5",
+    "mode": "descriptive2",
+    "cutoff": null,
+    "hits": 0,
+    "fp_per_image": 0.0
+  },
+  {
+    "phase": "test",
+    "method": "local_rms5",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 264,
+    "total": 464,
+    "recall": 0.5689655172413793,
+    "frames": 74,
+    "fp_per_image": 1.4324324324324325,
+    "boxhits": 261,
+    "bands": [
+      [
+        56,
+        113
+      ],
+      [
+        205,
+        341
+      ],
+      [
+        3,
+        10
+      ]
+    ],
+    "types": [
+      [
+        45,
+        106
+      ],
+      [
+        59,
+        83
+      ],
+      [
+        30,
+        72
+      ],
+      [
+        50,
+        77
+      ],
+      [
+        45,
+        62
+      ],
+      [
+        35,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_proj5",
+    "mode": "descriptive2",
+    "cutoff": null,
+    "hits": 0,
+    "fp_per_image": 0.0
+  },
+  {
+    "phase": "test",
+    "method": "local_proj5",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 276,
+    "total": 464,
+    "recall": 0.5948275862068966,
+    "frames": 74,
+    "fp_per_image": 1.2702702702702702,
+    "boxhits": 273,
+    "bands": [
+      [
+        59,
+        113
+      ],
+      [
+        214,
+        341
+      ],
+      [
+        3,
+        10
+      ]
+    ],
+    "types": [
+      [
+        43,
+        106
+      ],
+      [
+        59,
+        83
+      ],
+      [
+        33,
+        72
+      ],
+      [
+        50,
+        77
+      ],
+      [
+        49,
+        62
+      ],
+      [
+        42,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_rms7",
+    "mode": "descriptive2",
+    "cutoff": 0.880631,
+    "hits": 403,
+    "fp_per_image": 1.9189189189189189
+  },
+  {
+    "phase": "test",
+    "method": "local_rms7",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 296,
+    "total": 464,
+    "recall": 0.6379310344827587,
+    "frames": 74,
+    "fp_per_image": 1.0,
+    "boxhits": 289,
+    "bands": [
+      [
+        56,
+        113
+      ],
+      [
+        233,
+        341
+      ],
+      [
+        7,
+        10
+      ]
+    ],
+    "types": [
+      [
+        56,
+        106
+      ],
+      [
+        64,
+        83
+      ],
+      [
+        36,
+        72
+      ],
+      [
+        54,
+        77
+      ],
+      [
+        53,
+        62
+      ],
+      [
+        33,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_proj7",
+    "mode": "descriptive2",
+    "cutoff": 0.846139,
+    "hits": 414,
+    "fp_per_image": 1.945945945945946
+  },
+  {
+    "phase": "test",
+    "method": "local_proj7",
+    "mode": "top5",
+    "time_ms": null,
+    "hits": 297,
+    "total": 464,
+    "recall": 0.6400862068965517,
+    "frames": 74,
+    "fp_per_image": 0.9864864864864865,
+    "boxhits": 289,
+    "bands": [
+      [
+        58,
+        113
+      ],
+      [
+        231,
+        341
+      ],
+      [
+        8,
+        10
+      ]
+    ],
+    "types": [
+      [
+        57,
+        106
+      ],
+      [
+        64,
+        83
+      ],
+      [
+        34,
+        72
+      ],
+      [
+        52,
+        77
+      ],
+      [
+        56,
+        62
+      ],
+      [
+        34,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_rms9",
+    "mode": "descriptive2",
+    "cutoff": 0.753592,
+    "hits": 411,
+    "fp_per_image": 1.5945945945945945
+  },
+  {
+    "phase": "test",
+    "method": "local_rms9",
+    "mode": "top5",
+    "time_ms": 1.8007495000000873,
+    "hits": 322,
+    "total": 464,
+    "recall": 0.6939655172413793,
+    "frames": 74,
+    "fp_per_image": 0.6486486486486487,
+    "boxhits": 314,
+    "bands": [
+      [
+        65,
+        113
+      ],
+      [
+        249,
+        341
+      ],
+      [
+        8,
+        10
+      ]
+    ],
+    "types": [
+      [
+        64,
+        106
+      ],
+      [
+        67,
+        83
+      ],
+      [
+        38,
+        72
+      ],
+      [
+        59,
+        77
+      ],
+      [
+        55,
+        62
+      ],
+      [
+        39,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_proj9",
+    "mode": "descriptive2",
+    "cutoff": 0.678463,
+    "hits": 448,
+    "fp_per_image": 1.8918918918918919
+  },
+  {
+    "phase": "test",
+    "method": "local_proj9",
+    "mode": "top5",
+    "time_ms": 10.762521000000191,
+    "hits": 322,
+    "total": 464,
+    "recall": 0.6939655172413793,
+    "frames": 74,
+    "fp_per_image": 0.6486486486486487,
+    "boxhits": 315,
+    "bands": [
+      [
+        64,
+        113
+      ],
+      [
+        251,
+        341
+      ],
+      [
+        7,
+        10
+      ]
+    ],
+    "types": [
+      [
+        64,
+        106
+      ],
+      [
+        67,
+        83
+      ],
+      [
+        36,
+        72
+      ],
+      [
+        57,
+        77
+      ],
+      [
+        55,
+        62
+      ],
+      [
+        43,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_rms11",
+    "mode": "descriptive2",
+    "cutoff": 0.642824,
+    "hits": 426,
+    "fp_per_image": 1.9594594594594594
+  },
+  {
+    "phase": "test",
+    "method": "local_rms11",
+    "mode": "top5",
+    "time_ms": 1.7612709999998977,
+    "hits": 336,
+    "total": 464,
+    "recall": 0.7241379310344828,
+    "frames": 74,
+    "fp_per_image": 0.4594594594594595,
+    "boxhits": 327,
+    "bands": [
+      [
+        64,
+        113
+      ],
+      [
+        263,
+        341
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "types": [
+      [
+        68,
+        106
+      ],
+      [
+        69,
+        83
+      ],
+      [
+        42,
+        72
+      ],
+      [
+        60,
+        77
+      ],
+      [
+        57,
+        62
+      ],
+      [
+        40,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_proj11",
+    "mode": "locked2",
+    "cutoff": 1.0,
+    "hits": 22,
+    "total": 464,
+    "recall": 0.04741379310344827,
+    "frames": 74,
+    "fp_per_image": 0.10810810810810811,
+    "boxhits": 21,
+    "bands": [
+      [
+        0,
+        113
+      ],
+      [
+        21,
+        341
+      ],
+      [
+        1,
+        10
+      ]
+    ],
+    "types": [
+      [
+        2,
+        106
+      ],
+      [
+        4,
+        83
+      ],
+      [
+        2,
+        72
+      ],
+      [
+        0,
+        77
+      ],
+      [
+        14,
+        62
+      ],
+      [
+        0,
+        64
+      ]
+    ],
+    "alarm": 0.28378378378378377
+  },
+  {
+    "phase": "test",
+    "method": "local_proj11",
+    "mode": "descriptive2",
+    "cutoff": 0.608521,
+    "hits": 438,
+    "fp_per_image": 1.4864864864864864
+  },
+  {
+    "phase": "test",
+    "method": "local_proj11",
+    "mode": "top5",
+    "time_ms": 10.79241700000022,
+    "hits": 339,
+    "total": 464,
+    "recall": 0.7306034482758621,
+    "frames": 74,
+    "fp_per_image": 0.4189189189189189,
+    "boxhits": 332,
+    "bands": [
+      [
+        67,
+        113
+      ],
+      [
+        265,
+        341
+      ],
+      [
+        7,
+        10
+      ]
+    ],
+    "types": [
+      [
+        68,
+        106
+      ],
+      [
+        70,
+        83
+      ],
+      [
+        42,
+        72
+      ],
+      [
+        57,
+        77
+      ],
+      [
+        58,
+        62
+      ],
+      [
+        44,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_rms13",
+    "mode": "locked2",
+    "cutoff": 0.929465,
+    "hits": 46,
+    "total": 464,
+    "recall": 0.09913793103448276,
+    "frames": 74,
+    "fp_per_image": 0.0,
+    "boxhits": 43,
+    "bands": [
+      [
+        0,
+        113
+      ],
+      [
+        43,
+        341
+      ],
+      [
+        3,
+        10
+      ]
+    ],
+    "types": [
+      [
+        4,
+        106
+      ],
+      [
+        10,
+        83
+      ],
+      [
+        3,
+        72
+      ],
+      [
+        2,
+        77
+      ],
+      [
+        26,
+        62
+      ],
+      [
+        1,
+        64
+      ]
+    ],
+    "alarm": 0.4594594594594595
+  },
+  {
+    "phase": "test",
+    "method": "local_rms13",
+    "mode": "descriptive2",
+    "cutoff": 0.600788,
+    "hits": 403,
+    "fp_per_image": 1.972972972972973
+  },
+  {
+    "phase": "test",
+    "method": "local_rms13",
+    "mode": "top5",
+    "time_ms": 1.7718335000000973,
+    "hits": 333,
+    "total": 464,
+    "recall": 0.7176724137931034,
+    "frames": 74,
+    "fp_per_image": 0.5,
+    "boxhits": 324,
+    "bands": [
+      [
+        55,
+        113
+      ],
+      [
+        269,
+        341
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "types": [
+      [
+        65,
+        106
+      ],
+      [
+        72,
+        83
+      ],
+      [
+        42,
+        72
+      ],
+      [
+        56,
+        77
+      ],
+      [
+        58,
+        62
+      ],
+      [
+        40,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  },
+  {
+    "phase": "test",
+    "method": "local_proj13",
+    "mode": "locked2",
+    "cutoff": 0.922301,
+    "hits": 45,
+    "total": 464,
+    "recall": 0.09698275862068965,
+    "frames": 74,
+    "fp_per_image": 0.02702702702702703,
+    "boxhits": 42,
+    "bands": [
+      [
+        0,
+        113
+      ],
+      [
+        42,
+        341
+      ],
+      [
+        3,
+        10
+      ]
+    ],
+    "types": [
+      [
+        4,
+        106
+      ],
+      [
+        9,
+        83
+      ],
+      [
+        2,
+        72
+      ],
+      [
+        1,
+        77
+      ],
+      [
+        28,
+        62
+      ],
+      [
+        1,
+        64
+      ]
+    ],
+    "alarm": 0.4594594594594595
+  },
+  {
+    "phase": "test",
+    "method": "local_proj13",
+    "mode": "descriptive2",
+    "cutoff": 0.552934,
+    "hits": 430,
+    "fp_per_image": 2.0
+  },
+  {
+    "phase": "test",
+    "method": "local_proj13",
+    "mode": "top5",
+    "time_ms": 10.775188000000213,
+    "hits": 340,
+    "total": 464,
+    "recall": 0.7327586206896551,
+    "frames": 74,
+    "fp_per_image": 0.40540540540540543,
+    "boxhits": 331,
+    "bands": [
+      [
+        60,
+        113
+      ],
+      [
+        271,
+        341
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "types": [
+      [
+        71,
+        106
+      ],
+      [
+        75,
+        83
+      ],
+      [
+        39,
+        72
+      ],
+      [
+        56,
+        77
+      ],
+      [
+        58,
+        62
+      ],
+      [
+        41,
+        64
+      ]
+    ],
+    "alarm": 1.0
+  }
+]

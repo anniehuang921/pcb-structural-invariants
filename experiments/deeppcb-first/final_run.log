@@ -1,0 +1,39 @@
+audit defaultdict(<class 'collections.Counter'>, {'fit': Counter({'gray_pixels': 1081371, 'images': 70}), 'validation': Counter({'gray_pixels': 1125079, 'boxes': 221, 'images': 80, 'images_with_small': 0, 'small': 0, 'outside': 0}), 'test': Counter({'gray_pixels': 5203531, 'boxes': 464, 'images': 148, 'images_with_small': 0, 'small': 0, 'outside': 0})}) {'pairs': 21, 'landmarks': 105, 'p90': 2.23606797749979, 'coverage': [0.580952380952381, 0.8380952380952381, 0.9238095238095239, 0.9333333333333333, 0.9809523809523809], 'min_px': 3, 'group_coverage': {'group12000': [0.55, 0.85, 0.95, 1.0, 1.0], 'group12100': [0.65, 0.75, 0.75, 0.75, 1.0], 'group12300': [0.45, 0.8, 0.95, 0.95, 0.95], 'group77000': [0.4, 1.0, 1.0, 1.0, 1.0], 'group90100': [0.4, 0.75, 0.95, 0.95, 0.95], 'group92000': [0.9, 1.0, 1.0, 1.0, 1.0]}}
+validation abs_xor tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation abs_mean3 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation diagonal3 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation sparse3 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation minor3 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation general3 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation minor5 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation general5 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation minor7 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation general7 tiny 0 / 0 all 0 / 221 fp/i 0.0
+test abs_xor tiny 0 / 0 all 0 / 464 fp/i 0.0
+test abs_mean3 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test diagonal3 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test sparse3 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test minor3 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test general3 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test minor5 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test general5 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test minor7 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test general7 tiny 0 / 0 all 0 / 464 fp/i 0.0
+stress 0 abs_xor 0.0
+stress 0 abs_mean3 0.0
+stress 0 general3 0.0
+stress 1 abs_xor 0.0
+stress 1 abs_mean3 0.0
+stress 1 general3 0.0
+stress 2 abs_xor 0.0
+stress 2 abs_mean3 0.0
+stress 2 general3 0.0
+stress 3 abs_xor 0.0
+stress 3 abs_mean3 0.0
+stress 3 general3 0.0
+stress 4 abs_xor 0.0
+stress 4 abs_mean3 0.0
+stress 4 general3 0.0
+stress 5 abs_xor 0.0
+stress 5 abs_mean3 0.0
+stress 5 general3 0.0

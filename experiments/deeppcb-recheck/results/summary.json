@@ -1,0 +1,4188 @@
+{
+  "protocol_sha256": "c740ab0b51534e87ed41130d24e35566ca924178d5b9f9f49e3623bfbbda75a6",
+  "fit_ids": [
+    "77000002",
+    "77000042",
+    "77000052",
+    "77000048",
+    "77000009",
+    "77000020",
+    "77000028",
+    "77000069",
+    "77000064",
+    "77000060",
+    "77000039",
+    "77000004",
+    "77000015",
+    "77000084",
+    "77000092",
+    "77000045",
+    "77000096",
+    "77000083",
+    "77000003",
+    "77000019"
+  ],
+  "validation_ids": [
+    "92000049",
+    "92000086",
+    "92000035",
+    "92000006",
+    "92000055",
+    "92000026",
+    "92000102",
+    "92000093",
+    "92000048",
+    "92000089",
+    "92000083",
+    "92000076",
+    "92000002",
+    "92000098",
+    "92000105",
+    "92000038",
+    "92000074",
+    "92000057",
+    "92000108",
+    "92000032"
+  ],
+  "test_ids": [
+    "90100005",
+    "90100004",
+    "90100030",
+    "90100053",
+    "90100033",
+    "90100058",
+    "90100042",
+    "90100078",
+    "90100070",
+    "90100064",
+    "90100025",
+    "90100074",
+    "90100060",
+    "90100014",
+    "90100002",
+    "90100052",
+    "90100028",
+    "90100067",
+    "90100020",
+    "90100008",
+    "12100147",
+    "12100177",
+    "12100040",
+    "12100018",
+    "12100179",
+    "12100003",
+    "12100041",
+    "12100010",
+    "12100033",
+    "12100194",
+    "12100043",
+    "12100152",
+    "12100140",
+    "12100028",
+    "12100014",
+    "12100054",
+    "12100009",
+    "12100141",
+    "12100027",
+    "12100021",
+    "12300224",
+    "12300146",
+    "12300067",
+    "12300110",
+    "12300123",
+    "12300126",
+    "12300236",
+    "12300111",
+    "12300137",
+    "12300115",
+    "12300133",
+    "12300076",
+    "12300239",
+    "12300124",
+    "12300140",
+    "12300145",
+    "12300108",
+    "12300142",
+    "12300127",
+    "12300227",
+    "12000085",
+    "12000593",
+    "12000001",
+    "12000038",
+    "12000136",
+    "12000052",
+    "12000155",
+    "12000204",
+    "12000171",
+    "12000119",
+    "12000017",
+    "12000068",
+    "12000187",
+    "12000102"
+  ],
+  "normal_eigenvalues": [
+    0.0010376750440864808,
+    0.0011372586874935186,
+    0.0012073260630550988,
+    0.001332999082071326,
+    0.0014095967543282923,
+    0.0014734262346894828,
+    0.0016024454177239057,
+    0.0016979062846375203,
+    0.0017879647547294356,
+    0.0018290911580037008,
+    0.0020933935103028354,
+    0.002135096691829932,
+    0.002318179707845811,
+    0.0026082838790266846,
+    0.002667634638248502,
+    0.0029295974015562396,
+    0.003351953531492083,
+    0.0040592017590902535,
+    0.004115172941548485,
+    0.004174551408668832,
+    0.004449748611576081,
+    0.006096228129581796,
+    0.006234335706775222,
+    0.009658891807583867,
+    0.01648266579405461
+  ],
+  "metrics": [
+    {
+      "phase": "validation",
+      "method": "raw_rms5",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "raw_rms5",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "raw_rms5",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "raw_rms5",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 40,
+      "total": 105,
+      "recall": 0.38095238095238093,
+      "frames": 20,
+      "fp_per_image": 3.0,
+      "boxhits": 36,
+      "bands": [
+        [
+          2,
+          5
+        ],
+        [
+          32,
+          80
+        ],
+        [
+          6,
+          20
+        ]
+      ],
+      "types": [
+        [
+          4,
+          22
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          9,
+          20
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "validation",
+      "method": "global_rms5",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "global_rms5",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "global_rms5",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "global_rms5",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 40,
+      "total": 105,
+      "recall": 0.38095238095238093,
+      "frames": 20,
+      "fp_per_image": 3.0,
+      "boxhits": 36,
+      "bands": [
+        [
+          2,
+          5
+        ],
+        [
+          32,
+          80
+        ],
+        [
+          6,
+          20
+        ]
+      ],
+      "types": [
+        [
+          4,
+          22
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          9,
+          20
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms3",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms3",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms3",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms3",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 33,
+      "total": 105,
+      "recall": 0.3142857142857143,
+      "frames": 20,
+      "fp_per_image": 3.35,
+      "boxhits": 28,
+      "bands": [
+        [
+          1,
+          5
+        ],
+        [
+          28,
+          80
+        ],
+        [
+          4,
+          20
+        ]
+      ],
+      "types": [
+        [
+          3,
+          22
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          7,
+          20
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms5",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms5",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms5",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms5",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 40,
+      "total": 105,
+      "recall": 0.38095238095238093,
+      "frames": 20,
+      "fp_per_image": 3.0,
+      "boxhits": 36,
+      "bands": [
+        [
+          2,
+          5
+        ],
+        [
+          32,
+          80
+        ],
+        [
+          6,
+          20
+        ]
+      ],
+      "types": [
+        [
+          4,
+          22
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          9,
+          20
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms7",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms7",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms7",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_rms7",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 47,
+      "total": 105,
+      "recall": 0.44761904761904764,
+      "frames": 20,
+      "fp_per_image": 2.65,
+      "boxhits": 42,
+      "bands": [
+        [
+          2,
+          5
+        ],
+        [
+          36,
+          80
+        ],
+        [
+          9,
+          20
+        ]
+      ],
+      "types": [
+        [
+          7,
+          22
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          7,
+          20
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj3",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj3",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj3",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj3",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 35,
+      "total": 105,
+      "recall": 0.3333333333333333,
+      "frames": 20,
+      "fp_per_image": 3.25,
+      "boxhits": 31,
+      "bands": [
+        [
+          2,
+          5
+        ],
+        [
+          29,
+          80
+        ],
+        [
+          4,
+          20
+        ]
+      ],
+      "types": [
+        [
+          3,
+          22
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          9,
+          20
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj5",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj5",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj5",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj5",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 41,
+      "total": 105,
+      "recall": 0.3904761904761905,
+      "frames": 20,
+      "fp_per_image": 2.95,
+      "boxhits": 37,
+      "bands": [
+        [
+          2,
+          5
+        ],
+        [
+          33,
+          80
+        ],
+        [
+          6,
+          20
+        ]
+      ],
+      "types": [
+        [
+          4,
+          22
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          9,
+          20
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj7",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj7",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj7",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 105,
+      "recall": 0.0,
+      "frames": 20,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "types": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_proj7",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 48,
+      "total": 105,
+      "recall": 0.45714285714285713,
+      "frames": 20,
+      "fp_per_image": 2.6,
+      "boxhits": 43,
+      "bands": [
+        [
+          2,
+          5
+        ],
+        [
+          37,
+          80
+        ],
+        [
+          9,
+          20
+        ]
+      ],
+      "types": [
+        [
+          7,
+          22
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          7,
+          20
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_svd5",
+      "budget": 0.5,
+      "threshold": 0.534346,
+      "descriptive_hits": 32,
+      "descriptive_fp": 0.5,
+      "hits": 32,
+      "total": 105,
+      "recall": 0.3047619047619048,
+      "frames": 20,
+      "fp_per_image": 0.5,
+      "boxhits": 19,
+      "bands": [
+        [
+          1,
+          5
+        ],
+        [
+          19,
+          80
+        ],
+        [
+          12,
+          20
+        ]
+      ],
+      "types": [
+        [
+          14,
+          22
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.85
+    },
+    {
+      "phase": "validation",
+      "method": "local_svd5",
+      "budget": 2,
+      "threshold": 0.525357,
+      "descriptive_hits": 38,
+      "descriptive_fp": 1.15,
+      "hits": 38,
+      "total": 105,
+      "recall": 0.3619047619047619,
+      "frames": 20,
+      "fp_per_image": 1.15,
+      "boxhits": 24,
+      "bands": [
+        [
+          1,
+          5
+        ],
+        [
+          22,
+          80
+        ],
+        [
+          15,
+          20
+        ]
+      ],
+      "types": [
+        [
+          17,
+          22
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          3,
+          18
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "alarm": 0.95
+    },
+    {
+      "phase": "validation",
+      "method": "local_svd5",
+      "budget": 5,
+      "threshold": 0.514315,
+      "descriptive_hits": 90,
+      "descriptive_fp": 5.0,
+      "hits": 90,
+      "total": 105,
+      "recall": 0.8571428571428571,
+      "frames": 20,
+      "fp_per_image": 5.0,
+      "boxhits": 72,
+      "bands": [
+        [
+          3,
+          5
+        ],
+        [
+          68,
+          80
+        ],
+        [
+          19,
+          20
+        ]
+      ],
+      "types": [
+        [
+          21,
+          22
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          11,
+          20
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "validation",
+      "method": "local_svd5",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 62,
+      "total": 105,
+      "recall": 0.5904761904761905,
+      "frames": 20,
+      "fp_per_image": 1.9,
+      "boxhits": 43,
+      "bands": [
+        [
+          2,
+          5
+        ],
+        [
+          42,
+          80
+        ],
+        [
+          18,
+          20
+        ]
+      ],
+      "types": [
+        [
+          20,
+          22
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          6,
+          20
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "test",
+      "method": "raw_rms5",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "raw_rms5",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "raw_rms5",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "raw_rms5",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 242,
+      "total": 464,
+      "recall": 0.521551724137931,
+      "frames": 74,
+      "fp_per_image": 1.7297297297297298,
+      "boxhits": 239,
+      "bands": [
+        [
+          51,
+          113
+        ],
+        [
+          188,
+          341
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "types": [
+        [
+          40,
+          106
+        ],
+        [
+          53,
+          83
+        ],
+        [
+          27,
+          72
+        ],
+        [
+          48,
+          77
+        ],
+        [
+          42,
+          62
+        ],
+        [
+          32,
+          64
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "test",
+      "method": "global_rms5",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "global_rms5",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "global_rms5",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 406,
+      "descriptive_fp": 4.95945945945946,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "global_rms5",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 255,
+      "total": 464,
+      "recall": 0.5495689655172413,
+      "frames": 74,
+      "fp_per_image": 1.554054054054054,
+      "boxhits": 252,
+      "bands": [
+        [
+          55,
+          113
+        ],
+        [
+          197,
+          341
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "types": [
+        [
+          44,
+          106
+        ],
+        [
+          57,
+          83
+        ],
+        [
+          28,
+          72
+        ],
+        [
+          51,
+          77
+        ],
+        [
+          41,
+          62
+        ],
+        [
+          34,
+          64
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms3",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms3",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms3",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms3",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 164,
+      "total": 464,
+      "recall": 0.35344827586206895,
+      "frames": 74,
+      "fp_per_image": 2.7837837837837838,
+      "boxhits": 163,
+      "bands": [
+        [
+          46,
+          113
+        ],
+        [
+          117,
+          341
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "types": [
+        [
+          30,
+          106
+        ],
+        [
+          27,
+          83
+        ],
+        [
+          32,
+          72
+        ],
+        [
+          27,
+          77
+        ],
+        [
+          20,
+          62
+        ],
+        [
+          28,
+          64
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms5",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms5",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms5",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 450,
+      "descriptive_fp": 4.121621621621622,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms5",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 264,
+      "total": 464,
+      "recall": 0.5689655172413793,
+      "frames": 74,
+      "fp_per_image": 1.4324324324324325,
+      "boxhits": 261,
+      "bands": [
+        [
+          56,
+          113
+        ],
+        [
+          205,
+          341
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "types": [
+        [
+          45,
+          106
+        ],
+        [
+          59,
+          83
+        ],
+        [
+          30,
+          72
+        ],
+        [
+          50,
+          77
+        ],
+        [
+          45,
+          62
+        ],
+        [
+          35,
+          64
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms7",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms7",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 403,
+      "descriptive_fp": 1.9189189189189189,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms7",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 462,
+      "descriptive_fp": 4.0675675675675675,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_rms7",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 296,
+      "total": 464,
+      "recall": 0.6379310344827587,
+      "frames": 74,
+      "fp_per_image": 1.0,
+      "boxhits": 289,
+      "bands": [
+        [
+          56,
+          113
+        ],
+        [
+          233,
+          341
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "types": [
+        [
+          56,
+          106
+        ],
+        [
+          64,
+          83
+        ],
+        [
+          36,
+          72
+        ],
+        [
+          54,
+          77
+        ],
+        [
+          53,
+          62
+        ],
+        [
+          33,
+          64
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj3",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj3",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj3",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj3",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 217,
+      "total": 464,
+      "recall": 0.4676724137931034,
+      "frames": 74,
+      "fp_per_image": 2.0675675675675675,
+      "boxhits": 216,
+      "bands": [
+        [
+          62,
+          113
+        ],
+        [
+          154,
+          341
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "types": [
+        [
+          43,
+          106
+        ],
+        [
+          35,
+          83
+        ],
+        [
+          41,
+          72
+        ],
+        [
+          35,
+          77
+        ],
+        [
+          26,
+          62
+        ],
+        [
+          37,
+          64
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj5",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj5",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj5",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 463,
+      "descriptive_fp": 4.743243243243243,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj5",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 276,
+      "total": 464,
+      "recall": 0.5948275862068966,
+      "frames": 74,
+      "fp_per_image": 1.2702702702702702,
+      "boxhits": 273,
+      "bands": [
+        [
+          59,
+          113
+        ],
+        [
+          214,
+          341
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "types": [
+        [
+          43,
+          106
+        ],
+        [
+          59,
+          83
+        ],
+        [
+          33,
+          72
+        ],
+        [
+          50,
+          77
+        ],
+        [
+          49,
+          62
+        ],
+        [
+          42,
+          64
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj7",
+      "budget": 0.5,
+      "threshold": null,
+      "descriptive_hits": 0,
+      "descriptive_fp": 0.0,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj7",
+      "budget": 2,
+      "threshold": null,
+      "descriptive_hits": 414,
+      "descriptive_fp": 1.945945945945946,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj7",
+      "budget": 5,
+      "threshold": null,
+      "descriptive_hits": 464,
+      "descriptive_fp": 3.77027027027027,
+      "hits": 0,
+      "total": 464,
+      "recall": 0.0,
+      "frames": 74,
+      "fp_per_image": 0.0,
+      "boxhits": 0,
+      "bands": [
+        [
+          0,
+          113
+        ],
+        [
+          0,
+          341
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "types": [
+        [
+          0,
+          106
+        ],
+        [
+          0,
+          83
+        ],
+        [
+          0,
+          72
+        ],
+        [
+          0,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.0
+    },
+    {
+      "phase": "test",
+      "method": "local_proj7",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 297,
+      "total": 464,
+      "recall": 0.6400862068965517,
+      "frames": 74,
+      "fp_per_image": 0.9864864864864865,
+      "boxhits": 289,
+      "bands": [
+        [
+          58,
+          113
+        ],
+        [
+          231,
+          341
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "types": [
+        [
+          57,
+          106
+        ],
+        [
+          64,
+          83
+        ],
+        [
+          34,
+          72
+        ],
+        [
+          52,
+          77
+        ],
+        [
+          56,
+          62
+        ],
+        [
+          34,
+          64
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "test",
+      "method": "local_svd5",
+      "budget": 0.5,
+      "threshold": 0.534346,
+      "descriptive_hits": 112,
+      "descriptive_fp": 0.5,
+      "hits": 141,
+      "total": 464,
+      "recall": 0.30387931034482757,
+      "frames": 74,
+      "fp_per_image": 0.8918918918918919,
+      "boxhits": 136,
+      "bands": [
+        [
+          30,
+          113
+        ],
+        [
+          108,
+          341
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "types": [
+        [
+          64,
+          106
+        ],
+        [
+          40,
+          83
+        ],
+        [
+          20,
+          72
+        ],
+        [
+          17,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          0,
+          64
+        ]
+      ],
+      "alarm": 0.9459459459459459
+    },
+    {
+      "phase": "test",
+      "method": "local_svd5",
+      "budget": 2,
+      "threshold": 0.525357,
+      "descriptive_hits": 156,
+      "descriptive_fp": 1.7162162162162162,
+      "hits": 158,
+      "total": 464,
+      "recall": 0.34051724137931033,
+      "frames": 74,
+      "fp_per_image": 3.824324324324324,
+      "boxhits": 152,
+      "bands": [
+        [
+          35,
+          113
+        ],
+        [
+          120,
+          341
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "types": [
+        [
+          70,
+          106
+        ],
+        [
+          44,
+          83
+        ],
+        [
+          22,
+          72
+        ],
+        [
+          18,
+          77
+        ],
+        [
+          0,
+          62
+        ],
+        [
+          4,
+          64
+        ]
+      ],
+      "alarm": 0.9594594594594594
+    },
+    {
+      "phase": "test",
+      "method": "local_svd5",
+      "budget": 5,
+      "threshold": 0.514315,
+      "descriptive_hits": 230,
+      "descriptive_fp": 5.0,
+      "hits": 375,
+      "total": 464,
+      "recall": 0.8081896551724138,
+      "frames": 74,
+      "fp_per_image": 9.554054054054054,
+      "boxhits": 363,
+      "bands": [
+        [
+          89,
+          113
+        ],
+        [
+          278,
+          341
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "types": [
+        [
+          96,
+          106
+        ],
+        [
+          66,
+          83
+        ],
+        [
+          51,
+          72
+        ],
+        [
+          58,
+          77
+        ],
+        [
+          53,
+          62
+        ],
+        [
+          51,
+          64
+        ]
+      ],
+      "alarm": 1.0
+    },
+    {
+      "phase": "test",
+      "method": "local_svd5",
+      "budget": "top5",
+      "threshold": null,
+      "descriptive_hits": null,
+      "descriptive_fp": null,
+      "hits": 242,
+      "total": 464,
+      "recall": 0.521551724137931,
+      "frames": 74,
+      "fp_per_image": 1.7297297297297298,
+      "boxhits": 233,
+      "bands": [
+        [
+          56,
+          113
+        ],
+        [
+          180,
+          341
+        ],
+        [
+          6,
+          10
+        ]
+      ],
+      "types": [
+        [
+          74,
+          106
+        ],
+        [
+          55,
+          83
+        ],
+        [
+          35,
+          72
+        ],
+        [
+          35,
+          77
+        ],
+        [
+          19,
+          62
+        ],
+        [
+          24,
+          64
+        ]
+      ],
+      "alarm": 1.0
+    }
+  ],
+  "landmarks": [
+    {
+      "n": 100,
+      "p90": 2.8284271247461903,
+      "coverage_3": 0.92
+    },
+    {
+      "n": 100,
+      "p90": 2.23606797749979,
+      "coverage_3": 0.96
+    },
+    {
+      "n": 100,
+      "p90": 1.605556772979391,
+      "coverage_3": 0.97
+    }
+  ],
+  "registration_mean": {
+    "validation": {
+      "raw": 0.009652240278774893,
+      "global_error": 0.009652240278774893,
+      "local": 0.009405256313922028,
+      "accepted": 0.45
+    },
+    "test": {
+      "raw": 0.03375456915642098,
+      "global_error": 0.024904890446464836,
+      "local": 0.02125888784209408,
+      "accepted": 2.972972972972973
+    }
+  },
+  "paired": null,
+  "paired_top5": {
+    "recall_ci": [
+      0.012448132780082987,
+      0.04103893766420763
+    ],
+    "fp_ci": [
+      -0.25675675675675674,
+      -0.08108108108108109
+    ],
+    "group_deltas": {
+      "group90100": [
+        4,
+        134,
+        -4
+      ],
+      "group12100": [
+        0,
+        118,
+        0
+      ],
+      "group12300": [
+        2,
+        119,
+        -2
+      ],
+      "group12000": [
+        6,
+        93,
+        -6
+      ]
+    }
+  },
+  "timing_ms": {
+    "registration": 23.797562500000424,
+    "raw_rms5": 1.7843750000006153,
+    "global_rms5": 1.7663539999996924,
+    "local_rms3": 1.759770999999688,
+    "local_rms5": 1.7599790000002447,
+    "local_rms7": 1.7602289999993914,
+    "local_proj3": 10.764229500000555,
+    "local_proj5": 10.699750000000119,
+    "local_proj7": 10.693333500000346,
+    "local_svd5": 9.118437999999784
+  }
+}

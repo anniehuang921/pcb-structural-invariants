@@ -1,0 +1,45 @@
+Exception ignored in: <_io.FileIO name='results_final/alignment_landmarks.csv' mode='rb' closefd=True>
+Traceback (most recent call last):
+  File "/private/tmp/deep-pcb-run/exploratory_registration.py", line 58, in main
+    rows=list(csv.DictReader(open("results_final/alignment_landmarks.csv")))
+ResourceWarning: unclosed file <_io.TextIOWrapper name='results_final/alignment_landmarks.csv' mode='r' encoding='UTF-8'>
+validation_original abs_xor tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation_original abs_mean3 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation_original general3 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation_original general7 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation_aligned abs_xor tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation_aligned abs_mean3 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation_aligned general3 tiny 0 / 0 all 0 / 221 fp/i 0.0
+validation_aligned general7 tiny 0 / 0 all 0 / 221 fp/i 0.0
+test_original abs_xor tiny 0 / 0 all 0 / 464 fp/i 0.0
+test_original abs_mean3 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test_original general3 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test_original general7 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test_aligned abs_xor tiny 0 / 0 all 0 / 464 fp/i 0.0
+test_aligned abs_mean3 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test_aligned general3 tiny 0 / 0 all 0 / 464 fp/i 0.0
+test_aligned general7 tiny 0 / 0 all 0 / 464 fp/i 0.0
+stress 0 abs_xor 0.1400862068965517
+stress 0 abs_mean3 0.20689655172413793
+stress 0 general3 0.20689655172413793
+stress 0 general7 0.3620689655172414
+stress 1 abs_xor 0.13308189655172414
+stress 1 abs_mean3 0.18480603448275862
+stress 1 general3 0.18318965517241378
+stress 1 general7 0.3151939655172414
+stress 2 abs_xor 0.12015086206896551
+stress 2 abs_mean3 0.15355603448275862
+stress 2 general3 0.15355603448275862
+stress 2 general7 0.27478448275862066
+stress 3 abs_xor 0.10614224137931035
+stress 3 abs_mean3 0.14655172413793102
+stress 3 general3 0.14601293103448276
+stress 3 general7 0.2629310344827586
+stress 4 abs_xor 0.11153017241379311
+stress 4 abs_mean3 0.14547413793103448
+stress 4 general3 0.14493534482758622
+stress 4 general7 0.25646551724137934
+stress 5 abs_xor 0.10883620689655173
+stress 5 abs_mean3 0.13900862068965517
+stress 5 general3 0.13900862068965517
+stress 5 general7 0.2521551724137931

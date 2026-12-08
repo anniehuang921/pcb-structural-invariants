@@ -1,0 +1,1474 @@
+[
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041174",
+    "template": "PCBData/group00041/00041/00041174_temp.jpg",
+    "image": "PCBData/group00041/00041/00041174_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041174.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041128",
+    "template": "PCBData/group00041/00041/00041128_temp.jpg",
+    "image": "PCBData/group00041/00041/00041128_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041128.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041107",
+    "template": "PCBData/group00041/00041/00041107_temp.jpg",
+    "image": "PCBData/group00041/00041/00041107_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041107.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041135",
+    "template": "PCBData/group00041/00041/00041135_temp.jpg",
+    "image": "PCBData/group00041/00041/00041135_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041135.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041086",
+    "template": "PCBData/group00041/00041/00041086_temp.jpg",
+    "image": "PCBData/group00041/00041/00041086_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041086.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041085",
+    "template": "PCBData/group00041/00041/00041085_temp.jpg",
+    "image": "PCBData/group00041/00041/00041085_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041085.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041129",
+    "template": "PCBData/group00041/00041/00041129_temp.jpg",
+    "image": "PCBData/group00041/00041/00041129_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041129.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041014",
+    "template": "PCBData/group00041/00041/00041014_temp.jpg",
+    "image": "PCBData/group00041/00041/00041014_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041014.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041028",
+    "template": "PCBData/group00041/00041/00041028_temp.jpg",
+    "image": "PCBData/group00041/00041/00041028_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041028.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041143",
+    "template": "PCBData/group00041/00041/00041143_temp.jpg",
+    "image": "PCBData/group00041/00041/00041143_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041143.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041002",
+    "template": "PCBData/group00041/00041/00041002_temp.jpg",
+    "image": "PCBData/group00041/00041/00041002_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041002.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041011",
+    "template": "PCBData/group00041/00041/00041011_temp.jpg",
+    "image": "PCBData/group00041/00041/00041011_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041011.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041066",
+    "template": "PCBData/group00041/00041/00041066_temp.jpg",
+    "image": "PCBData/group00041/00041/00041066_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041066.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group00041",
+    "id": "00041079",
+    "template": "PCBData/group00041/00041/00041079_temp.jpg",
+    "image": "PCBData/group00041/00041/00041079_test.jpg",
+    "annotation": "PCBData/group00041/00041_not/00041079.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000056",
+    "template": "PCBData/group13000/13000/13000056_temp.jpg",
+    "image": "PCBData/group13000/13000/13000056_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000056.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000189",
+    "template": "PCBData/group13000/13000/13000189_temp.jpg",
+    "image": "PCBData/group13000/13000/13000189_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000189.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000046",
+    "template": "PCBData/group13000/13000/13000046_temp.jpg",
+    "image": "PCBData/group13000/13000/13000046_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000046.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000001",
+    "template": "PCBData/group13000/13000/13000001_temp.jpg",
+    "image": "PCBData/group13000/13000/13000001_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000001.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000193",
+    "template": "PCBData/group13000/13000/13000193_temp.jpg",
+    "image": "PCBData/group13000/13000/13000193_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000193.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000037",
+    "template": "PCBData/group13000/13000/13000037_temp.jpg",
+    "image": "PCBData/group13000/13000/13000037_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000037.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000018",
+    "template": "PCBData/group13000/13000/13000018_temp.jpg",
+    "image": "PCBData/group13000/13000/13000018_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000018.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000184",
+    "template": "PCBData/group13000/13000/13000184_temp.jpg",
+    "image": "PCBData/group13000/13000/13000184_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000184.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000003",
+    "template": "PCBData/group13000/13000/13000003_temp.jpg",
+    "image": "PCBData/group13000/13000/13000003_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000003.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000041",
+    "template": "PCBData/group13000/13000/13000041_temp.jpg",
+    "image": "PCBData/group13000/13000/13000041_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000041.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000126",
+    "template": "PCBData/group13000/13000/13000126_temp.jpg",
+    "image": "PCBData/group13000/13000/13000126_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000126.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000075",
+    "template": "PCBData/group13000/13000/13000075_temp.jpg",
+    "image": "PCBData/group13000/13000/13000075_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000075.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000194",
+    "template": "PCBData/group13000/13000/13000194_temp.jpg",
+    "image": "PCBData/group13000/13000/13000194_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000194.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group13000",
+    "id": "13000047",
+    "template": "PCBData/group13000/13000/13000047_temp.jpg",
+    "image": "PCBData/group13000/13000/13000047_test.jpg",
+    "annotation": "PCBData/group13000/13000_not/13000047.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085288",
+    "template": "PCBData/group20085/20085/20085288_temp.jpg",
+    "image": "PCBData/group20085/20085/20085288_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085288.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085250",
+    "template": "PCBData/group20085/20085/20085250_temp.jpg",
+    "image": "PCBData/group20085/20085/20085250_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085250.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085264",
+    "template": "PCBData/group20085/20085/20085264_temp.jpg",
+    "image": "PCBData/group20085/20085/20085264_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085264.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085257",
+    "template": "PCBData/group20085/20085/20085257_temp.jpg",
+    "image": "PCBData/group20085/20085/20085257_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085257.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085165",
+    "template": "PCBData/group20085/20085/20085165_temp.jpg",
+    "image": "PCBData/group20085/20085/20085165_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085165.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085283",
+    "template": "PCBData/group20085/20085/20085283_temp.jpg",
+    "image": "PCBData/group20085/20085/20085283_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085283.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085012",
+    "template": "PCBData/group20085/20085/20085012_temp.jpg",
+    "image": "PCBData/group20085/20085/20085012_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085012.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085266",
+    "template": "PCBData/group20085/20085/20085266_temp.jpg",
+    "image": "PCBData/group20085/20085/20085266_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085266.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085148",
+    "template": "PCBData/group20085/20085/20085148_temp.jpg",
+    "image": "PCBData/group20085/20085/20085148_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085148.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085076",
+    "template": "PCBData/group20085/20085/20085076_temp.jpg",
+    "image": "PCBData/group20085/20085/20085076_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085076.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085045",
+    "template": "PCBData/group20085/20085/20085045_temp.jpg",
+    "image": "PCBData/group20085/20085/20085045_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085045.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085173",
+    "template": "PCBData/group20085/20085/20085173_temp.jpg",
+    "image": "PCBData/group20085/20085/20085173_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085173.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085042",
+    "template": "PCBData/group20085/20085/20085042_temp.jpg",
+    "image": "PCBData/group20085/20085/20085042_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085042.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group20085",
+    "id": "20085282",
+    "template": "PCBData/group20085/20085/20085282_temp.jpg",
+    "image": "PCBData/group20085/20085/20085282_test.jpg",
+    "annotation": "PCBData/group20085/20085_not/20085282.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000086",
+    "template": "PCBData/group44000/44000/44000086_temp.jpg",
+    "image": "PCBData/group44000/44000/44000086_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000086.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000063",
+    "template": "PCBData/group44000/44000/44000063_temp.jpg",
+    "image": "PCBData/group44000/44000/44000063_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000063.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000088",
+    "template": "PCBData/group44000/44000/44000088_temp.jpg",
+    "image": "PCBData/group44000/44000/44000088_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000088.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000106",
+    "template": "PCBData/group44000/44000/44000106_temp.jpg",
+    "image": "PCBData/group44000/44000/44000106_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000106.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000109",
+    "template": "PCBData/group44000/44000/44000109_temp.jpg",
+    "image": "PCBData/group44000/44000/44000109_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000109.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000092",
+    "template": "PCBData/group44000/44000/44000092_temp.jpg",
+    "image": "PCBData/group44000/44000/44000092_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000092.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000103",
+    "template": "PCBData/group44000/44000/44000103_temp.jpg",
+    "image": "PCBData/group44000/44000/44000103_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000103.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000090",
+    "template": "PCBData/group44000/44000/44000090_temp.jpg",
+    "image": "PCBData/group44000/44000/44000090_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000090.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000084",
+    "template": "PCBData/group44000/44000/44000084_temp.jpg",
+    "image": "PCBData/group44000/44000/44000084_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000084.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000073",
+    "template": "PCBData/group44000/44000/44000073_temp.jpg",
+    "image": "PCBData/group44000/44000/44000073_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000073.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000082",
+    "template": "PCBData/group44000/44000/44000082_temp.jpg",
+    "image": "PCBData/group44000/44000/44000082_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000082.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000108",
+    "template": "PCBData/group44000/44000/44000108_temp.jpg",
+    "image": "PCBData/group44000/44000/44000108_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000108.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000100",
+    "template": "PCBData/group44000/44000/44000100_temp.jpg",
+    "image": "PCBData/group44000/44000/44000100_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000100.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group44000",
+    "id": "44000091",
+    "template": "PCBData/group44000/44000/44000091_temp.jpg",
+    "image": "PCBData/group44000/44000/44000091_test.jpg",
+    "annotation": "PCBData/group44000/44000_not/44000091.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600003",
+    "template": "PCBData/group50600/50600/50600003_temp.jpg",
+    "image": "PCBData/group50600/50600/50600003_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600003.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600043",
+    "template": "PCBData/group50600/50600/50600043_temp.jpg",
+    "image": "PCBData/group50600/50600/50600043_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600043.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600005",
+    "template": "PCBData/group50600/50600/50600005_temp.jpg",
+    "image": "PCBData/group50600/50600/50600005_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600005.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600044",
+    "template": "PCBData/group50600/50600/50600044_temp.jpg",
+    "image": "PCBData/group50600/50600/50600044_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600044.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600008",
+    "template": "PCBData/group50600/50600/50600008_temp.jpg",
+    "image": "PCBData/group50600/50600/50600008_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600008.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600011",
+    "template": "PCBData/group50600/50600/50600011_temp.jpg",
+    "image": "PCBData/group50600/50600/50600011_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600011.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600039",
+    "template": "PCBData/group50600/50600/50600039_temp.jpg",
+    "image": "PCBData/group50600/50600/50600039_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600039.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600045",
+    "template": "PCBData/group50600/50600/50600045_temp.jpg",
+    "image": "PCBData/group50600/50600/50600045_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600045.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600029",
+    "template": "PCBData/group50600/50600/50600029_temp.jpg",
+    "image": "PCBData/group50600/50600/50600029_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600029.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600020",
+    "template": "PCBData/group50600/50600/50600020_temp.jpg",
+    "image": "PCBData/group50600/50600/50600020_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600020.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600019",
+    "template": "PCBData/group50600/50600/50600019_temp.jpg",
+    "image": "PCBData/group50600/50600/50600019_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600019.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600002",
+    "template": "PCBData/group50600/50600/50600002_temp.jpg",
+    "image": "PCBData/group50600/50600/50600002_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600002.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600028",
+    "template": "PCBData/group50600/50600/50600028_temp.jpg",
+    "image": "PCBData/group50600/50600/50600028_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600028.txt"
+  },
+  {
+    "role": "fit",
+    "group": "group50600",
+    "id": "50600012",
+    "template": "PCBData/group50600/50600/50600012_temp.jpg",
+    "image": "PCBData/group50600/50600/50600012_test.jpg",
+    "annotation": "PCBData/group50600/50600_not/50600012.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000002",
+    "template": "PCBData/group77000/77000/77000002_temp.jpg",
+    "image": "PCBData/group77000/77000/77000002_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000002.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000042",
+    "template": "PCBData/group77000/77000/77000042_temp.jpg",
+    "image": "PCBData/group77000/77000/77000042_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000042.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000052",
+    "template": "PCBData/group77000/77000/77000052_temp.jpg",
+    "image": "PCBData/group77000/77000/77000052_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000052.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000048",
+    "template": "PCBData/group77000/77000/77000048_temp.jpg",
+    "image": "PCBData/group77000/77000/77000048_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000048.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000009",
+    "template": "PCBData/group77000/77000/77000009_temp.jpg",
+    "image": "PCBData/group77000/77000/77000009_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000009.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000020",
+    "template": "PCBData/group77000/77000/77000020_temp.jpg",
+    "image": "PCBData/group77000/77000/77000020_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000020.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000028",
+    "template": "PCBData/group77000/77000/77000028_temp.jpg",
+    "image": "PCBData/group77000/77000/77000028_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000028.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000069",
+    "template": "PCBData/group77000/77000/77000069_temp.jpg",
+    "image": "PCBData/group77000/77000/77000069_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000069.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000064",
+    "template": "PCBData/group77000/77000/77000064_temp.jpg",
+    "image": "PCBData/group77000/77000/77000064_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000064.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000060",
+    "template": "PCBData/group77000/77000/77000060_temp.jpg",
+    "image": "PCBData/group77000/77000/77000060_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000060.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000039",
+    "template": "PCBData/group77000/77000/77000039_temp.jpg",
+    "image": "PCBData/group77000/77000/77000039_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000039.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000004",
+    "template": "PCBData/group77000/77000/77000004_temp.jpg",
+    "image": "PCBData/group77000/77000/77000004_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000004.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000015",
+    "template": "PCBData/group77000/77000/77000015_temp.jpg",
+    "image": "PCBData/group77000/77000/77000015_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000015.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000084",
+    "template": "PCBData/group77000/77000/77000084_temp.jpg",
+    "image": "PCBData/group77000/77000/77000084_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000084.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000092",
+    "template": "PCBData/group77000/77000/77000092_temp.jpg",
+    "image": "PCBData/group77000/77000/77000092_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000092.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000045",
+    "template": "PCBData/group77000/77000/77000045_temp.jpg",
+    "image": "PCBData/group77000/77000/77000045_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000045.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000096",
+    "template": "PCBData/group77000/77000/77000096_temp.jpg",
+    "image": "PCBData/group77000/77000/77000096_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000096.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000083",
+    "template": "PCBData/group77000/77000/77000083_temp.jpg",
+    "image": "PCBData/group77000/77000/77000083_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000083.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000003",
+    "template": "PCBData/group77000/77000/77000003_temp.jpg",
+    "image": "PCBData/group77000/77000/77000003_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000003.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group77000",
+    "id": "77000019",
+    "template": "PCBData/group77000/77000/77000019_temp.jpg",
+    "image": "PCBData/group77000/77000/77000019_test.jpg",
+    "annotation": "PCBData/group77000/77000_not/77000019.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000049",
+    "template": "PCBData/group92000/92000/92000049_temp.jpg",
+    "image": "PCBData/group92000/92000/92000049_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000049.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000086",
+    "template": "PCBData/group92000/92000/92000086_temp.jpg",
+    "image": "PCBData/group92000/92000/92000086_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000086.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000035",
+    "template": "PCBData/group92000/92000/92000035_temp.jpg",
+    "image": "PCBData/group92000/92000/92000035_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000035.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000006",
+    "template": "PCBData/group92000/92000/92000006_temp.jpg",
+    "image": "PCBData/group92000/92000/92000006_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000006.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000055",
+    "template": "PCBData/group92000/92000/92000055_temp.jpg",
+    "image": "PCBData/group92000/92000/92000055_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000055.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000026",
+    "template": "PCBData/group92000/92000/92000026_temp.jpg",
+    "image": "PCBData/group92000/92000/92000026_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000026.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000102",
+    "template": "PCBData/group92000/92000/92000102_temp.jpg",
+    "image": "PCBData/group92000/92000/92000102_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000102.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000093",
+    "template": "PCBData/group92000/92000/92000093_temp.jpg",
+    "image": "PCBData/group92000/92000/92000093_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000093.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000048",
+    "template": "PCBData/group92000/92000/92000048_temp.jpg",
+    "image": "PCBData/group92000/92000/92000048_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000048.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000089",
+    "template": "PCBData/group92000/92000/92000089_temp.jpg",
+    "image": "PCBData/group92000/92000/92000089_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000089.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000083",
+    "template": "PCBData/group92000/92000/92000083_temp.jpg",
+    "image": "PCBData/group92000/92000/92000083_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000083.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000076",
+    "template": "PCBData/group92000/92000/92000076_temp.jpg",
+    "image": "PCBData/group92000/92000/92000076_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000076.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000002",
+    "template": "PCBData/group92000/92000/92000002_temp.jpg",
+    "image": "PCBData/group92000/92000/92000002_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000002.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000098",
+    "template": "PCBData/group92000/92000/92000098_temp.jpg",
+    "image": "PCBData/group92000/92000/92000098_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000098.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000105",
+    "template": "PCBData/group92000/92000/92000105_temp.jpg",
+    "image": "PCBData/group92000/92000/92000105_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000105.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000038",
+    "template": "PCBData/group92000/92000/92000038_temp.jpg",
+    "image": "PCBData/group92000/92000/92000038_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000038.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000074",
+    "template": "PCBData/group92000/92000/92000074_temp.jpg",
+    "image": "PCBData/group92000/92000/92000074_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000074.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000057",
+    "template": "PCBData/group92000/92000/92000057_temp.jpg",
+    "image": "PCBData/group92000/92000/92000057_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000057.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000108",
+    "template": "PCBData/group92000/92000/92000108_temp.jpg",
+    "image": "PCBData/group92000/92000/92000108_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000108.txt"
+  },
+  {
+    "role": "validation",
+    "group": "group92000",
+    "id": "92000032",
+    "template": "PCBData/group92000/92000/92000032_temp.jpg",
+    "image": "PCBData/group92000/92000/92000032_test.jpg",
+    "annotation": "PCBData/group92000/92000_not/92000032.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100005",
+    "template": "PCBData/group90100/90100/90100005_temp.jpg",
+    "image": "PCBData/group90100/90100/90100005_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100005.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100004",
+    "template": "PCBData/group90100/90100/90100004_temp.jpg",
+    "image": "PCBData/group90100/90100/90100004_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100004.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100030",
+    "template": "PCBData/group90100/90100/90100030_temp.jpg",
+    "image": "PCBData/group90100/90100/90100030_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100030.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100053",
+    "template": "PCBData/group90100/90100/90100053_temp.jpg",
+    "image": "PCBData/group90100/90100/90100053_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100053.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100033",
+    "template": "PCBData/group90100/90100/90100033_temp.jpg",
+    "image": "PCBData/group90100/90100/90100033_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100033.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100058",
+    "template": "PCBData/group90100/90100/90100058_temp.jpg",
+    "image": "PCBData/group90100/90100/90100058_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100058.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100042",
+    "template": "PCBData/group90100/90100/90100042_temp.jpg",
+    "image": "PCBData/group90100/90100/90100042_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100042.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100078",
+    "template": "PCBData/group90100/90100/90100078_temp.jpg",
+    "image": "PCBData/group90100/90100/90100078_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100078.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100070",
+    "template": "PCBData/group90100/90100/90100070_temp.jpg",
+    "image": "PCBData/group90100/90100/90100070_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100070.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100064",
+    "template": "PCBData/group90100/90100/90100064_temp.jpg",
+    "image": "PCBData/group90100/90100/90100064_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100064.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100025",
+    "template": "PCBData/group90100/90100/90100025_temp.jpg",
+    "image": "PCBData/group90100/90100/90100025_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100025.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100074",
+    "template": "PCBData/group90100/90100/90100074_temp.jpg",
+    "image": "PCBData/group90100/90100/90100074_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100074.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100060",
+    "template": "PCBData/group90100/90100/90100060_temp.jpg",
+    "image": "PCBData/group90100/90100/90100060_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100060.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100014",
+    "template": "PCBData/group90100/90100/90100014_temp.jpg",
+    "image": "PCBData/group90100/90100/90100014_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100014.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100002",
+    "template": "PCBData/group90100/90100/90100002_temp.jpg",
+    "image": "PCBData/group90100/90100/90100002_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100002.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100052",
+    "template": "PCBData/group90100/90100/90100052_temp.jpg",
+    "image": "PCBData/group90100/90100/90100052_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100052.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100028",
+    "template": "PCBData/group90100/90100/90100028_temp.jpg",
+    "image": "PCBData/group90100/90100/90100028_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100028.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100067",
+    "template": "PCBData/group90100/90100/90100067_temp.jpg",
+    "image": "PCBData/group90100/90100/90100067_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100067.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100020",
+    "template": "PCBData/group90100/90100/90100020_temp.jpg",
+    "image": "PCBData/group90100/90100/90100020_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100020.txt"
+  },
+  {
+    "role": "test",
+    "group": "group90100",
+    "id": "90100008",
+    "template": "PCBData/group90100/90100/90100008_temp.jpg",
+    "image": "PCBData/group90100/90100/90100008_test.jpg",
+    "annotation": "PCBData/group90100/90100_not/90100008.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100147",
+    "template": "PCBData/group12100/12100/12100147_temp.jpg",
+    "image": "PCBData/group12100/12100/12100147_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100147.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100177",
+    "template": "PCBData/group12100/12100/12100177_temp.jpg",
+    "image": "PCBData/group12100/12100/12100177_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100177.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100040",
+    "template": "PCBData/group12100/12100/12100040_temp.jpg",
+    "image": "PCBData/group12100/12100/12100040_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100040.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100018",
+    "template": "PCBData/group12100/12100/12100018_temp.jpg",
+    "image": "PCBData/group12100/12100/12100018_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100018.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100179",
+    "template": "PCBData/group12100/12100/12100179_temp.jpg",
+    "image": "PCBData/group12100/12100/12100179_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100179.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100003",
+    "template": "PCBData/group12100/12100/12100003_temp.jpg",
+    "image": "PCBData/group12100/12100/12100003_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100003.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100041",
+    "template": "PCBData/group12100/12100/12100041_temp.jpg",
+    "image": "PCBData/group12100/12100/12100041_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100041.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100010",
+    "template": "PCBData/group12100/12100/12100010_temp.jpg",
+    "image": "PCBData/group12100/12100/12100010_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100010.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100033",
+    "template": "PCBData/group12100/12100/12100033_temp.jpg",
+    "image": "PCBData/group12100/12100/12100033_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100033.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100194",
+    "template": "PCBData/group12100/12100/12100194_temp.jpg",
+    "image": "PCBData/group12100/12100/12100194_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100194.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100043",
+    "template": "PCBData/group12100/12100/12100043_temp.jpg",
+    "image": "PCBData/group12100/12100/12100043_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100043.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100152",
+    "template": "PCBData/group12100/12100/12100152_temp.jpg",
+    "image": "PCBData/group12100/12100/12100152_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100152.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100140",
+    "template": "PCBData/group12100/12100/12100140_temp.jpg",
+    "image": "PCBData/group12100/12100/12100140_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100140.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100028",
+    "template": "PCBData/group12100/12100/12100028_temp.jpg",
+    "image": "PCBData/group12100/12100/12100028_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100028.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100014",
+    "template": "PCBData/group12100/12100/12100014_temp.jpg",
+    "image": "PCBData/group12100/12100/12100014_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100014.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100054",
+    "template": "PCBData/group12100/12100/12100054_temp.jpg",
+    "image": "PCBData/group12100/12100/12100054_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100054.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100009",
+    "template": "PCBData/group12100/12100/12100009_temp.jpg",
+    "image": "PCBData/group12100/12100/12100009_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100009.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100141",
+    "template": "PCBData/group12100/12100/12100141_temp.jpg",
+    "image": "PCBData/group12100/12100/12100141_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100141.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100027",
+    "template": "PCBData/group12100/12100/12100027_temp.jpg",
+    "image": "PCBData/group12100/12100/12100027_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100027.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12100",
+    "id": "12100021",
+    "template": "PCBData/group12100/12100/12100021_temp.jpg",
+    "image": "PCBData/group12100/12100/12100021_test.jpg",
+    "annotation": "PCBData/group12100/12100_not/12100021.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300224",
+    "template": "PCBData/group12300/12300/12300224_temp.jpg",
+    "image": "PCBData/group12300/12300/12300224_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300224.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300146",
+    "template": "PCBData/group12300/12300/12300146_temp.jpg",
+    "image": "PCBData/group12300/12300/12300146_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300146.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300067",
+    "template": "PCBData/group12300/12300/12300067_temp.jpg",
+    "image": "PCBData/group12300/12300/12300067_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300067.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300110",
+    "template": "PCBData/group12300/12300/12300110_temp.jpg",
+    "image": "PCBData/group12300/12300/12300110_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300110.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300123",
+    "template": "PCBData/group12300/12300/12300123_temp.jpg",
+    "image": "PCBData/group12300/12300/12300123_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300123.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300126",
+    "template": "PCBData/group12300/12300/12300126_temp.jpg",
+    "image": "PCBData/group12300/12300/12300126_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300126.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300236",
+    "template": "PCBData/group12300/12300/12300236_temp.jpg",
+    "image": "PCBData/group12300/12300/12300236_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300236.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300111",
+    "template": "PCBData/group12300/12300/12300111_temp.jpg",
+    "image": "PCBData/group12300/12300/12300111_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300111.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300137",
+    "template": "PCBData/group12300/12300/12300137_temp.jpg",
+    "image": "PCBData/group12300/12300/12300137_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300137.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300115",
+    "template": "PCBData/group12300/12300/12300115_temp.jpg",
+    "image": "PCBData/group12300/12300/12300115_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300115.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300133",
+    "template": "PCBData/group12300/12300/12300133_temp.jpg",
+    "image": "PCBData/group12300/12300/12300133_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300133.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300076",
+    "template": "PCBData/group12300/12300/12300076_temp.jpg",
+    "image": "PCBData/group12300/12300/12300076_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300076.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300239",
+    "template": "PCBData/group12300/12300/12300239_temp.jpg",
+    "image": "PCBData/group12300/12300/12300239_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300239.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300124",
+    "template": "PCBData/group12300/12300/12300124_temp.jpg",
+    "image": "PCBData/group12300/12300/12300124_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300124.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300140",
+    "template": "PCBData/group12300/12300/12300140_temp.jpg",
+    "image": "PCBData/group12300/12300/12300140_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300140.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300145",
+    "template": "PCBData/group12300/12300/12300145_temp.jpg",
+    "image": "PCBData/group12300/12300/12300145_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300145.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300108",
+    "template": "PCBData/group12300/12300/12300108_temp.jpg",
+    "image": "PCBData/group12300/12300/12300108_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300108.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300142",
+    "template": "PCBData/group12300/12300/12300142_temp.jpg",
+    "image": "PCBData/group12300/12300/12300142_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300142.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300127",
+    "template": "PCBData/group12300/12300/12300127_temp.jpg",
+    "image": "PCBData/group12300/12300/12300127_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300127.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12300",
+    "id": "12300227",
+    "template": "PCBData/group12300/12300/12300227_temp.jpg",
+    "image": "PCBData/group12300/12300/12300227_test.jpg",
+    "annotation": "PCBData/group12300/12300_not/12300227.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000085",
+    "template": "PCBData/group12000/12000/12000085_temp.jpg",
+    "image": "PCBData/group12000/12000/12000085_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000085.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000593",
+    "template": "PCBData/group12000/12000/12000593_temp.jpg",
+    "image": "PCBData/group12000/12000/12000593_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000593.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000001",
+    "template": "PCBData/group12000/12000/12000001_temp.jpg",
+    "image": "PCBData/group12000/12000/12000001_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000001.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000038",
+    "template": "PCBData/group12000/12000/12000038_temp.jpg",
+    "image": "PCBData/group12000/12000/12000038_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000038.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000136",
+    "template": "PCBData/group12000/12000/12000136_temp.jpg",
+    "image": "PCBData/group12000/12000/12000136_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000136.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000052",
+    "template": "PCBData/group12000/12000/12000052_temp.jpg",
+    "image": "PCBData/group12000/12000/12000052_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000052.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000155",
+    "template": "PCBData/group12000/12000/12000155_temp.jpg",
+    "image": "PCBData/group12000/12000/12000155_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000155.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000204",
+    "template": "PCBData/group12000/12000/12000204_temp.jpg",
+    "image": "PCBData/group12000/12000/12000204_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000204.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000171",
+    "template": "PCBData/group12000/12000/12000171_temp.jpg",
+    "image": "PCBData/group12000/12000/12000171_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000171.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000119",
+    "template": "PCBData/group12000/12000/12000119_temp.jpg",
+    "image": "PCBData/group12000/12000/12000119_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000119.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000017",
+    "template": "PCBData/group12000/12000/12000017_temp.jpg",
+    "image": "PCBData/group12000/12000/12000017_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000017.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000068",
+    "template": "PCBData/group12000/12000/12000068_temp.jpg",
+    "image": "PCBData/group12000/12000/12000068_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000068.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000187",
+    "template": "PCBData/group12000/12000/12000187_temp.jpg",
+    "image": "PCBData/group12000/12000/12000187_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000187.txt"
+  },
+  {
+    "role": "test",
+    "group": "group12000",
+    "id": "12000102",
+    "template": "PCBData/group12000/12000/12000102_temp.jpg",
+    "image": "PCBData/group12000/12000/12000102_test.jpg",
+    "annotation": "PCBData/group12000/12000_not/12000102.txt"
+  }
+]
