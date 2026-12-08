@@ -1,0 +1,9 @@
+family,ranking,position,hits,fp
+M4,M4,M4,12,37
+M4,M4_center,M4_center,1,37
+M4,M4_center,M4,1,37
+M4,M4,M4_center,12,37
+M5,M5,M5,17,37
+M5,M5_center,M5_center,56,37
+M5,M5_center,M5,56,37
+M5,M5,M5_center,17,37
