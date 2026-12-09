@@ -1,0 +1,22 @@
+{
+  "dataset_commit": "08e98c4db5922613fb97176eb3d6497d48260cb1",
+  "data_and_training_seed": 20261210,
+  "bootstrap_seed": 1210,
+  "bootstrap_replicates": 1200,
+  "scales": [7, 11, 13],
+  "stride_of_restoration_patches": 4,
+  "alarm_cell": 11,
+  "alarm_margin": 12,
+  "near_duplicate_thumbnail_mae": 2,
+  "positive_support_fraction": 0.5,
+  "negative_margin_px": 7,
+  "max_bag_size": 8,
+  "ridge_lambda": 4,
+  "logistic_iterations": 60,
+  "classifier_weight_decay": [0.001, 0.02],
+  "mlp_hidden_units": 64,
+  "adam_learning_rate": 0.001,
+  "mlp_mil_epochs": 10,
+  "budgets_fp_per_image": [0.5, 1.0],
+  "exploratory_validation_dimensions_per_scale": 16
+}

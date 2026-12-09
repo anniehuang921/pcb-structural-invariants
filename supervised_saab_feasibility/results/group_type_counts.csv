@@ -1,0 +1,16 @@
+group,role,images,class1,class2,class3,class4,class5,class6
+group00041,fit,221,304,212,372,273,245,236
+group12000,excluded_prior,14,23,19,11,15,14,11
+group12100,excluded_prior,28,33,26,26,34,23,25
+group12100,test,118,145,105,151,111,120,120
+group12300,excluded_prior,28,37,27,35,24,24,26
+group12300,test,70,100,53,77,62,65,70
+group13000,fit,216,211,141,328,262,255,254
+group20085,excluded_duplicate,3,0,0,0,0,3,0
+group20085,fit,322,508,474,460,394,314,275
+group44000,fit,100,160,120,147,111,99,110
+group50600,fit,79,85,70,72,72,57,76
+group77000,validation,107,89,76,107,83,90,113
+group90100,excluded_prior,28,50,36,31,27,25,26
+group90100,test,46,59,52,45,40,45,47
+group92000,validation,120,138,95,103,117,95,112

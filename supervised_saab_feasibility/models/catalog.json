@@ -1,0 +1,866 @@
+[
+ {
+  "name": "saab_7_s_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   7
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7_a_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   7
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7_sa_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   7
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_11_s_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   11
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_11_a_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   11
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_11_sa_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   11
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_13_s_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   13
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_13_a_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   13
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_13_sa_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7-11_s_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   7,
+   11
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7-11_a_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   7,
+   11
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7-11_sa_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   7,
+   11
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_11-13_s_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   11,
+   13
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_11-13_a_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   11,
+   13
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_11-13_sa_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7-11-13_s_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7-11-13_a_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7-11-13_sa_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7-11-13_sa_lr_0.02",
+  "rep": "saab",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.02
+ },
+ {
+  "name": "saab_7-11-13_sa_mlp_0.001",
+  "rep": "saab",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "mlp",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7-11-13_sa_mlp_0.02",
+  "rep": "saab",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "mlp",
+  "wd": 0.02
+ },
+ {
+  "name": "saab_7-11-13_sa_milmax_0.001",
+  "rep": "saab",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "milmax",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7-11-13_sa_millse_0.001",
+  "rep": "saab",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "millse",
+  "wd": 0.001
+ },
+ {
+  "name": "saab_7-11-13_sa_ctx_lr_0.001",
+  "rep": "saab",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": true,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7_s_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   7
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7_a_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   7
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7_sa_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   7
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_11_s_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   11
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_11_a_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   11
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_11_sa_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   11
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_13_s_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   13
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_13_a_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   13
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_13_sa_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7-11_s_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7-11_a_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7-11_sa_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_11-13_s_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   11,
+   13
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_11-13_a_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   11,
+   13
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_11-13_sa_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7-11-13_s_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7-11-13_a_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7-11-13_sa_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7-11-13_sa_lr_0.02",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.02
+ },
+ {
+  "name": "pixel_7-11-13_sa_mlp_0.001",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "mlp",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7-11-13_sa_mlp_0.02",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "mlp",
+  "wd": 0.02
+ },
+ {
+  "name": "pixel_7-11-13_sa_milmax_0.001",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "milmax",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7-11-13_sa_millse_0.001",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "millse",
+  "wd": 0.001
+ },
+ {
+  "name": "pixel_7-11-13_sa_ctx_lr_0.001",
+  "rep": "pixel",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": true,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7_s_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   7
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7_a_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   7
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7_sa_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   7
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_11_s_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   11
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_11_a_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   11
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_11_sa_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   11
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_13_s_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   13
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_13_a_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   13
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_13_sa_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7-11_s_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   7,
+   11
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7-11_a_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   7,
+   11
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7-11_sa_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   7,
+   11
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_11-13_s_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   11,
+   13
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_11-13_a_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   11,
+   13
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_11-13_sa_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7-11-13_s_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "s",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7-11-13_a_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "a",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7-11-13_sa_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7-11-13_sa_lr_0.02",
+  "rep": "dct",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "lr",
+  "wd": 0.02
+ },
+ {
+  "name": "dct_7-11-13_sa_mlp_0.001",
+  "rep": "dct",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "mlp",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7-11-13_sa_mlp_0.02",
+  "rep": "dct",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "mlp",
+  "wd": 0.02
+ },
+ {
+  "name": "dct_7-11-13_sa_milmax_0.001",
+  "rep": "dct",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "milmax",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7-11-13_sa_millse_0.001",
+  "rep": "dct",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": false,
+  "family": "millse",
+  "wd": 0.001
+ },
+ {
+  "name": "dct_7-11-13_sa_ctx_lr_0.001",
+  "rep": "dct",
+  "scales": [
+   7,
+   11,
+   13
+  ],
+  "mode": "sa",
+  "context": true,
+  "family": "lr",
+  "wd": 0.001
+ }
+]
