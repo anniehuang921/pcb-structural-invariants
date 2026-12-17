@@ -1,0 +1,14 @@
+*.log
+*.so
+*.pyc
+*.png
+*.pdf
+*.jpg
+*.jpeg
+*.zip
+*.xlsx
+*/maps/
+audit/C.npy
+audit/environment.json
+**/test/*.npz
+**/validation/*.npz

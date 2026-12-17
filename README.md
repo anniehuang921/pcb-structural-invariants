@@ -1,6 +1,27 @@
-# PCB 局部結構量與瑕疵定位
+# HW3 · CPU-only PCB defect localization
 
-Mini-Thesis 探討同版型 PCB 的正常模板與待測影像經對位後，哪些局部量測能容忍正常位移，同時保留瑕疵訊號。
+研究問題是，在固定誤報預算下，如何把局部的正常預測誤差轉成能落在 PCB 瑕疵框內的警報？本版以正常模板擬合，涵蓋 **RC2 密集重建、RC6 遮住中心的預測、RC7 多尺度融合**。早期 H、有限體與固定前五候選實驗另列於下方。
+
+| 目的 | 入口 |
+|---|---|
+| 從零安裝、固定 DeepPCB 版本、自訂切分、種子和完整重跑 | [實驗指南](experiment_unified/README.md) |
+| 逐項追溯主文與補充表圖、製圖指令 | [表圖對照](experiment_unified/TRACE.md) |
+| 查原始歷史數值 | [三種門檻與 Top-K](experiment_unified/rc7_fusion/results/comparison.csv) · [預算與命中框數](experiment_unified/rc7_fusion/results/budgets.csv) · [RC6 逐種子](experiment_unified/rc6_run/results/all.csv) |
+| 審查驗證範圍及未測事項 | [驗證紀錄](experiment_unified/TESTED.md) |
+
+在 repo 根目錄執行下列命令即可核對封存數字。只需 Python 3.12 標準庫，不需要 GPU、原始影像或訓練。
+
+```sh
+python3 experiment_unified/verify_archive.py
+```
+
+**如何讀結果**　歷史評估共 234 對、1,467 框。在回顧式 0.5 FP/Image 預算下，三尺度平均的 Pixel-wise 命中 696 框，Window RMS 命中 360 框。單尺度 13×13 在相同曲線預算命中 724 框，但套用驗證集真框鎖定門檻只命中 396 框、39 次誤報。這兩種數字回答不同問題。CPU 實測不能用來推論耗電，完整 Saab 換基也沒有提升相同條件下的線性 Ridge。
+
+本版不附 DeepPCB 原圖、個人工作紀錄或論文。自訂來源群切分不同於官方排行榜，重複探索過的歷史資料不能支持外部泛化主張。下列早期研究的分母及配準規則各異，不可與主表合併。
+
+## 早期實驗存檔
+
+早期 Mini-Thesis 探討同版型 PCB 的正常模板與待測影像經對位後，哪些局部量測能容忍正常位移，同時保留瑕疵訊號。
 
 | 進度 | 內容與入口 |
 |---|---|
@@ -13,7 +34,7 @@ Mini-Thesis 探討同版型 PCB 的正常模板與待測影像經對位後，哪
 | 設計階段 | [一週實驗設計](experiments/deeppcb-recheck/DeepPCB_OneWeek_Design.md)。後續討論擴及幾何、連通和多個局部量測的空間交集。其檢測效果尚待驗證。 |
 | 早期探索 | [Grid 單張影像實驗與當時的課程稿](experiments/grid-pilot/README.md)。Grid 與 DeepPCB 分開評估。 |
 
-## 如何核對數字
+### 如何核對早期數字
 
 尺度實驗使用 74 對影像、464 個標註框。每張最多取五個位置時，13×13 直接差分命中 333 個框，其中斷線 65/106。逐框表中選取 `class_id=1`，加總 `local_rms13` 即可核對斷線結果。固定候選名額和驗證集鎖定門檻是兩種評估條件，各表需依相應條件解讀。
 

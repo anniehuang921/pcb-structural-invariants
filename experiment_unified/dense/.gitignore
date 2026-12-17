@@ -1,0 +1,5 @@
+ops.so
+boot.so
+results/*/*/[0-9]*.npz
+results/*/*/*_curve.npz
+cache/

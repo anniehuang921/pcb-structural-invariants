@@ -1,0 +1,13 @@
+{
+ "stage":0,"approved_for_scoring":false,
+ "dataset":"08e98c4db5922613fb97176eb3d6497d48260cb1",
+ "manifest":"d8d75b8e2f989b6e03418873407eeeb16590f435d6ff784f0e194352733d53a4",
+ "P0":{"decode":"Pillow.L","size":640,"scale":255,"dtype":"float32","registration":"identity"},
+ "C":{"cell":11,"margin":12,"phase_level":128,"window":3,"tie_factor":200,"main":"fixed_center","control":"common_phase_peak"},
+ "nms_distance":11,"budget":0.5,"threads":1,
+ "scales":[7,11,13],"stride":4,"patch_start":6,"patch_stop_exclusive":634,
+ "fit_seed":20261214,"cal_seed":20261215,"fit_samples":76,"ridge_avg":0.00006151480199923107,
+ "floor":0.00392156862745098,"quantile":0.95,"bootstrap":[20261216,5000],
+ "ssim":{"window":7,"range":1,"gaussian":false,"padding":"reflect","sample_covariance":false},
+ "A6":{"enabled":false,"seeds":[20261217,20261218],"layers":[242,64,1]}
+}

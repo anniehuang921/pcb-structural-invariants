@@ -1,0 +1,3 @@
+*.so
+budget.c
+results/f/*/*.npz

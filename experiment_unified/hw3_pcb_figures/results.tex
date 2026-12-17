@@ -1,0 +1,9 @@
+% Insert in Results near Table tab:spatial. Copy aggregation.pdf to figures/.
+\begin{figure}[tb]
+  \centering
+  \includegraphics[width=0.95\linewidth]{figures/aggregation.pdf}
+  \caption{Residual aggregation on matched $96\times96$ DeepPCB crops from Table~\ref{tab:spatial}. Cyan boxes show annotations. White rings mark retained alarms after non-maximum suppression. Each map shows the score divided by its own retrospective threshold at 0.5 FP/Image (window RMS 1.38954, pixel-wise 3.51267). Both rules use mean fusion over widths 7, 11 and 13. Rows illustrate selected outcomes from one source group, not their prevalence.}
+  \label{fig:pcb-aggregation}
+\end{figure}
+% Suggested discussion, integrate with existing smoothing caveat:
+% Figure~\ref{fig:pcb-aggregation} shows that the broader RMS response can also yield a match missed by pixel-wise aggregation. Both smoothing and the order of averaging and taking magnitudes change, so the examples cannot isolate either effect.
